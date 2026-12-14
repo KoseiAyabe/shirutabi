@@ -11,11 +11,26 @@ const destinations: Record<string, number[]> = targets;
 const countryNames: Record<string, string[]> = countries;
 const detailUrl = "/data/ne-50m-admin-0-countries.geojson";
 const detailZoom = 3;
+const maxZoom = 6;
 
 const globeStyle: StyleSpecification = {
   version: 8,
   projection: { type: "globe" },
   sources: {
+    // The smallest destinations include every country missing at 1:110m.
+    locations: {
+      type: "geojson",
+      data: {
+        type: "FeatureCollection",
+        features: Object.entries(destinations)
+          .filter(([, target]) => target[2] === maxZoom)
+          .map(([code, [longitude, latitude]]) => ({
+            type: "Feature",
+            properties: { code },
+            geometry: { type: "Point", coordinates: [longitude, latitude] },
+          })),
+      },
+    },
     countries: {
       type: "geojson",
       data: "/data/ne-110m-admin-0-countries.geojson",
@@ -46,6 +61,18 @@ const globeStyle: StyleSpecification = {
       type: "line",
       paint: { "line-color": "#859d9e", "line-width": 0.55 },
     },
+    {
+      id: "small-country",
+      source: "locations",
+      type: "circle",
+      filter: ["==", ["get", "code"], ""],
+      paint: {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 3, 5, 6, 2],
+        "circle-color": "#ed9852",
+        "circle-stroke-color": "#173b34",
+        "circle-stroke-width": 1.5,
+      },
+    },
   ],
 };
 
@@ -59,7 +86,9 @@ export default function Globe() {
 
   useEffect(() => {
     if (status === "ready") {
-      mapRef.current?.setFilter("selection", ["==", ["get", "code"], selected]);
+      for (const layer of ["selection", "small-country"]) {
+        mapRef.current?.setFilter(layer, ["==", ["get", "code"], selected]);
+      }
     }
   }, [selected, status]);
 
@@ -68,7 +97,10 @@ export default function Globe() {
     if (!destination || status !== "ready" || !map) return;
 
     containerRef.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
-    const [longitude, latitude, zoom] = destinations[destination];
+    const [longitude, latitude, targetZoom] = destinations[destination];
+    // Leave room for neighbors on narrow screens and keep detail opt-in.
+    const regionalZoom = map.getContainer().clientWidth < 480 ? 2.4 : 2.8;
+    const zoom = Math.min(targetZoom, regionalZoom);
     const center: [number, number] = [longitude, latitude];
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       map.jumpTo({ center, zoom });
@@ -97,7 +129,7 @@ export default function Globe() {
           center: [100, 25],
           zoom: initialZoom,
           minZoom: 0,
-          maxZoom: 6,
+          maxZoom,
           cooperativeGestures: true,
           dragRotate: false,
           pitchWithRotate: false,

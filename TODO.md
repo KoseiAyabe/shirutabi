@@ -14,9 +14,12 @@
 4. Codex起動前に承認と利用枠を確認。承認された実行ごとに指定モデル・思考レベルを選び、実際の設定を記録。選べなければ黙って切り替えず確認する。追加クレジット購入、従量課金 API、自動再試行はしない。
 5. ブランチ作成・コミットは許可された範囲のみ。push、PR作成、公開や本番操作は別途承認。秘密情報や個人の設定資料はコミットしない。
 
+6. 今後のローカルコミットは、原則として検証済みの WE チケット 1 件を単位とする。今回は初回のため、承認済みの WE-01・WE-02・WE-02B をまとめる。
+
 ## MVPの作業キュー
-- [ ] **WE-01 開発の土台** — **Sol / Medium** — TypeScript と静的ビルドをセットアップ。スマホ幅の空画面が表示でき、READMEの手順で型チェックとビルドが通る。
-- [ ] **WE-02 地球儀の最小表示** — **Sol / Medium** — MapLibre と静的境界データで回転・ピンチ・ズーム。公開データの出典・利用条件を記録。地図APIキーなし。記事・採点は対象外。
+- [x] ✅ **WE-01 開発の土台** — **Sol / Medium** — TypeScript と静的ビルドをセットアップ。スマホ幅の空画面が表示でき、READMEの手順で型チェックとビルドが通る。
+- [x] ✅ **WE-02 地球儀の最小表示** — **Sol / Medium** — MapLibre と静的境界データで回転・ピンチ・ズーム。公開データの出典・利用条件を記録。地図APIキーなし。記事・採点は対象外。
+- [x] ✅ **WE-02B 地球儀の描画比較** — **Sol / Medium** — 日本・ニュージーランドで 1:110m と 1:50m を同じカメラで比較し、モバイル相当の読み込みを測定する。
 - [ ] **WE-03 国選択と詳細カード** — **Astra / Medium** — 地球儀から国を選ぶと強調と簡易カードが連動。タップとドラッグを区別し、小国にはマーカーまたは一覧で代替。360px幅でカードが操作を妨げない。
 - [ ] **WE-04 検索 → カメラ位置合わせ** — **Astra / Medium** — 日本語・英語で検索、候補確定時だけ移動。カードに隠れない。カナダ・シンガポール・フィジーで確認。動きを減らす設定では即時移動でも可。
 - [ ] **WE-05 地球儀の実機検証** — **Sol / Medium** — iPhone Safari と Android Chrome で初回操作までの時間・転送量・ドラッグやピンチ・フォールバックを記録。未確保の端末は未検証と書く。測定で再現したWebGL・投影・カメラの難題だけ別チケットにし、Astra / High を検討する。
@@ -25,7 +28,61 @@
 
 モデル名は実行時に使えるシリーズ名で確認する。利用枠を比較するための重複実行はしない。
 
+## WE-01 の確認ポイント
+- 前提：ローカルの Node.js と npm。実装は TypeScript と Next.js の静的出力。着手承認は WE-01 のみ。
+- 対象外：地球儀・国データ・DB・外部有料 API・公開。
+- [x] 1. ロックファイル付きの静的ビルド設定を作り、依存関係をインストールする。
+- [x] 2. スマホ向けのルート画面と README を追加し、開発サーバーで `/` を確認する。
+- [x] 3. README の手順で型チェックと本番ビルドを実行し、静的成果物の `/` とモバイル幅を確認する。実機の結果は個別に記録する。
+
+## WE-02 の確認ポイント
+- 前提：WE-01 の静的出力、MapLibre GL JS、Natural Earth の公開境界データ。
+- 対象外：外部タイル・CDN・API キー、地形、国選択と詳細カード、検索、採点。
+- [x] 1. MapLibre と静的 GeoJSON を追加し、データの版・出典・利用条件とファイル内容を確認する。
+- [x] 2. ローカルスタイルと地球儀、操作ガイド、WebGL 非対応時の表示を追加する。開発サーバーの `/` とデータの配信を確認する。
+- [x] 3. 型チェックと静的ビルドを実行し、スマホ幅で描画・ドラッグ・ズーム・フォールバックを確認する。ピンチと実機の確認範囲を明記する。
+
+## WE-02B の確認ポイント
+- [x] 1. 既存差分を確認し、Natural Earth 1:50m の元データと 1:110m の転送量を確認する。
+- [x] 2. 同じカメラで日本・ニュージーランドを比較撮影し、両案のコールドロードを測定して採用案を決める。
+- [x] 3. 採用案の型チェックと静的ビルド、幅 360px での操作とフォールバックを確認し、対象ファイルだけをローカルコミットする。
+
 ## 再開メモ（作業ごとに更新）
-- 状態：Git準備。実装・実機検証は未着手。
-- 次：WE-01。承認後に Sol / Medium で、1項目だけ着手。
+
+### WE-02B
+- 状態：✅ 比較とローカル検証を完了。開始時の `main` は `785fc2d`。ステージ済み変更なし。既存の差分は前回記録の WE-01・WE-02 のファイル一覧と一致。
+- モデル／思考レベル：指定は GPT-6.2 Sol / Medium。実行設定は独立に確認できていない。モデル変更は行っていない。
+- WE-02B の変更ファイル：`TODO.md`、`README.md`、`app/globe.tsx`、`app/globals.css`、`public/data/ne-50m-admin-0-countries.geojson`。
+- データ確認：Natural Earth Vector `v5.1.2` の Admin 0 – Countries 1:50m（版 5.1.1、パブリックドメイン）。242 地物のポリゴンを確認。両案とも属性を除去し座標を保持。1:110m は 257,054 B（gzip 93,887 B）、1:50m は 2,276,572 B（gzip 826,254 B）。WE-02 の静的ビルド成功。
+- 比較結果：両案を同じ 360×360 CSS px・DPR 2・ズーム 3.7 で描画。日本の島・湾とニュージーランドの海峡・フィヨルドが 1:50m で明瞭になった。画像は `.next/cache/we02b/World-Explorer-WE-02B-Comparison.png`（Git 対象外）。
+- コールドロード：Mac のヘッドレス Chrome 360×560 CSS px・DPR 2、各回新規プロファイル、キャッシュなし。ループバック配信で GeoJSON のみ gzip、待ち 80 ms＋200,000 B/s に制限。ナビゲーション開始から地球儀を表示するまでの時間は 1:110m が 774 / 724 / 721 ms（中央値 724 ms）、即時 1:50m が 4,482 / 4,445 / 4,453 ms（中央値 4,453 ms）。実機の測定値ではない。
+- 判断：ライト配色を残し、初回は 1:110m、国を見渡せる倍率まで拡大したときに 1:50m を追加で読む。
+- 採用案の検証：`npm run typecheck` と `npm run build` は成功。同条件の幅 360px で初回 730 / 748 / 738 ms（中央値 738 ms）。初回に 1:50m のリクエストなし。ドラッグ、ズームボタン、ズーム 3 以上で詳細を取得して海岸線が変化すること、詳細データが HTTP 404 のときの 1:110m 表示とズームの継続、WebGL なしの代替表示を確認。
+- 残件：実機・実回線・実機ピンチは未検証。比較画像は Library の `libfile_95bac0da0b4081918f0ec1992bce35d9` に保存。比較と検証のサーバーは停止済み。
+- Git：WE-01・WE-02・WE-02B の提供ファイルをこの初回ローカルコミットにまとめる。画像、テスト用スクリプト、静的ビルド成果物は Git 対象外。
+- 次の操作：`git show --stat HEAD` でローカルコミットを確認し、README の手順でライト配色と詳細表示をレビューする。WE-03 は未着手。承認後に WE-03 の確認ポイントを記録し、タップとドラッグを区別した国選択に着手する。
+
+### WE-02
+- 状態：WE-02 ✅ ローカル検証完了、レビュー待ち。`main` は `785fc2d`。WE-01 と WE-02 の変更は未コミット。
+- モデル／思考レベル：指定は GPT-6.2 Sol / Medium。実行設定は独立に確認できていない。モデル変更は行っていない。
+- 変更ファイル：`TODO.md`、`README.md`、`package.json`、`package-lock.json`、`app/globe.tsx`、`app/globals.css`、`app/layout.tsx`、`app/page.tsx`、`public/data/ne-110m-admin-0-countries.geojson`。
+- 検証：`git status --short --branch --untracked-files=all` と `git rev-parse --short HEAD` で開始状態を確認。
+- データ検証：Natural Earth Vector `v5.1.2` の Admin 0 – Countries 1:110m（版 5.1.1、パブリックドメイン）。属性を除去し座標を保持。177 件の Polygon／MultiPolygon、リングの閉鎖、同梱ファイルの SHA-256 を確認。`npm ls maplibre-gl --depth=0` で 5.24.2 を確認。
+- 開発サーバー：`npm run dev -- --hostname 127.0.0.1`。 `curl --noproxy '*' -fsS` で `/` と GeoJSON が HTTP 200。ルートの初期 HTML と、配信されたデータが同梱ファイルと一致することを確認。
+- 本番ビルド：`npm ci`、`npm run typecheck`、`npm run build` 成功。`/` を静的生成。README の `python3 -m http.server 4173 --bind 127.0.0.1 --directory out` で配信し、`curl --noproxy '*' -fsS` の HTML と GeoJSON が静的成果物と一致。
+- 静的ページのブラウザー検証：Mac のヘッドレス Chrome／幅 360 CSS px で陸・海・国境を描画。マウスドラッグで表示範囲が変化し、拡大ボタンで拡大。タッチエミュレーションで 2 本指のピンチによる拡大と 1 本指のページスクロールを確認。WebGL を無効化したテストでは代替メッセージを表示。ページと MapLibre ワーカーの HTTP(S) リクエストはすべて同一オリジン。通常表示と代替表示のスクリーンショットは `.next/we02-globe-360.png` と `.next/we02-globe-fallback.png`。
+- 残件：実機の iPhone Safari、Android Chrome と実機でのピンチは未検証。サーバーは停止済み。
+- 次の操作：`git status --short --branch --untracked-files=all` で差分を確認し、README のローカル起動手順で地球儀をレビューする。WE-03 は未着手。承認後、WE-03 の確認ポイントを TODO に記録し、タップとドラッグを区別できる国選択から着手する。
+
+### WE-01（完了時点の記録）
+- 状態：WE-01 ✅ ローカル検証完了、レビュー待ち。`main` は `785fc2d`。変更は未コミット。
+- モデル／思考レベル：承認時の指定は GPT-6.2 Sol / Medium。実行設定は独立に確認できていない。モデル変更は行っていない。
+- 変更ファイル：`.gitignore`、`TODO.md`、`README.md`、`app/globals.css`、`app/layout.tsx`、`app/page.tsx`、`next.config.ts`、`package-lock.json`、`package.json`、`tsconfig.json`。
+- 検証：Node.js 24.23.0／npm 11.21.3 で依存関係のインストールに成功。`npm ls --depth=0` で Next.js 16.5.1、React 19.3.1、TypeScript 5.9.3 を確認。`git diff --check` 成功。
+- 開始時の確認：`git status --short --branch` と `git rev-parse --short HEAD` で開始状態を確認。
+- 開発サーバー：`npm run dev -- --hostname 127.0.0.1` で `/` が HTTP 200。HTML の見出しと本文を確認。`git diff --exit-code -- AGENTS.md` 成功。
+- 本番ビルド：`npm ci`、`npm run typecheck`、`npm run build` は成功。`/` は静的生成。README の `python3 -m http.server 4173 --bind 127.0.0.1 --directory out` と `curl --noproxy '*' -fsS` で HTTP 200、応答が `out/index.html` と一致。
+- モバイル幅：Mac のヘッドレス Chrome で静的サーバーの `/` を 320×740 と 360×740 CSS px で表示し、見出し・本文・CSS の読み込み、横スクロールなし、カードが画面内に収まることを確認。360 px のスクリーンショットを目視確認（ローカルの `.next/we01-mobile-360.png`）。
+- 残件・ブロッカー：実機の iPhone Safari と Android Chrome は未検証。Chrome の自動 favicon リクエストは 404（favicon は未実装）。WE-01 のローカル検証に残るブロッカーなし。
+- 次の操作：`git status --short --branch --untracked-files=all` と `git diff -- .gitignore TODO.md`、新規ファイルをレビューする。WE-02 は未着手。承認後に WE-02 の確認ポイントをここに記録し、MapLibre と静的境界データを選び、出典と利用条件を記録してから最小の地球儀表示に着手する。
 - 記録：対象ID｜状態｜ブランチ・コミット（あれば）｜実モデル・思考レベル｜変更ファイル｜検証と結果｜残件｜次の操作

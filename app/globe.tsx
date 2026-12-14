@@ -25,7 +25,7 @@ const globeStyle: StyleSpecification = {
       id: "land",
       source: "countries",
       type: "fill",
-      paint: { "fill-color": "#f8f3e7", "fill-antialias": false },
+      paint: { "fill-color": "#fff5df", "fill-antialias": false },
     },
     {
       id: "boundaries",

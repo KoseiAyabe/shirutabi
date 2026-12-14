@@ -95,7 +95,7 @@ h1 {
   font-weight: 600;
 }
 
-.country-panel select,
+.country-panel input,
 .country-card button {
   min-height: 44px;
   border: 1px solid #9eb7ae;
@@ -106,8 +106,32 @@ h1 {
   padding-inline: 0.6rem;
 }
 
-.country-panel select {
+.country-panel input {
   width: 100%;
+  box-sizing: border-box;
+}
+
+#country-results {
+  margin: 0.375rem 0 0;
+  padding: 0;
+  max-height: 12rem;
+  overflow-y: auto;
+  list-style: none;
+  border: 1px solid #9eb7ae;
+  border-radius: 0.6rem;
+}
+
+#country-results li {
+  cursor: pointer;
+  padding: 0.75rem;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+#country-results li:hover,
+#country-results [aria-selected="true"] {
+  background: #d9ece7;
+  box-shadow: inset 4px 0 #206559;
 }
 
 .country-card {

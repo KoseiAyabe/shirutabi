@@ -3,8 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import type { GeoJSONSource, Map as GlobeMap, StyleSpecification } from "maplibre-gl";
 
+import CountrySearch from "./country-search";
+import targets from "./targets.json";
 import countries from "./countries.json";
 
+const destinations: Record<string, number[]> = targets;
 const countryNames: Record<string, string[]> = countries;
 const detailUrl = "/data/ne-50m-admin-0-countries.geojson";
 const detailZoom = 3;
@@ -47,6 +50,7 @@ const globeStyle: StyleSpecification = {
 };
 
 export default function Globe() {
+  const [destination, setDestination] = useState("");
   const [selected, setSelected] = useState("");
   const mapRef = useRef<GlobeMap | null>(null);
   const country = countryNames[selected];
@@ -58,6 +62,21 @@ export default function Globe() {
       mapRef.current?.setFilter("selection", ["==", ["get", "code"], selected]);
     }
   }, [selected, status]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!destination || status !== "ready" || !map) return;
+
+    containerRef.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
+    const [longitude, latitude, zoom] = destinations[destination];
+    const center: [number, number] = [longitude, latitude];
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      map.jumpTo({ center, zoom });
+    } else {
+      map.easeTo({ center, zoom, duration: 450 });
+    }
+    setDestination("");
+  }, [destination, status]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -113,7 +132,10 @@ export default function Globe() {
         mapRef.current = map;
         map.on("click", "land", ({ features }) => {
           const code = features?.[0]?.properties.code;
-          if (Object.hasOwn(countryNames, code)) setSelected(code);
+          if (Object.hasOwn(countryNames, code)) {
+            setDestination("");
+            setSelected(code);
+          }
         });
         map.on("zoomend", loadDetail);
         map.touchZoomRotate.disableRotation();
@@ -164,17 +186,12 @@ export default function Globe() {
         </figcaption>
       </figure>
       <section className="country-panel" aria-label="国と地域">
-        <label htmlFor="country">国・地域を選ぶ</label>
-        <select
-          id="country"
-          value={selected}
-          onChange={(event) => setSelected(event.target.value)}
-        >
-          <option value="">未選択</option>
-          {Object.entries(countryNames).map(([code, [name, english]]) => (
-            <option key={code} value={code}>{name} / {english}</option>
-          ))}
-        </select>
+        <CountrySearch
+          onConfirm={(code) => {
+            setSelected(code);
+            setDestination(code);
+          }}
+        />
         <div aria-live="polite" aria-atomic="true">
           {country && (
             <article className="country-card">
@@ -187,7 +204,10 @@ export default function Globe() {
                   <dt>公用語</dt><dd>英語・フランス語</dd>
                 </dl>
               )}
-              <button type="button" onClick={() => setSelected("")}>選択解除</button>
+              <button type="button" onClick={() => {
+                setDestination("");
+                setSelected("");
+              }}>選択解除</button>
             </article>
           )}
         </div>

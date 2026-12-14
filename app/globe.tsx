@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import type { GeoJSONSource, Map as GlobeMap, StyleSpecification } from "maplibre-gl";
 
+import countries from "./countries.json";
+
+const countryNames: Record<string, string[]> = countries;
 const detailUrl = "/data/ne-50m-admin-0-countries.geojson";
 const detailZoom = 3;
 
@@ -28,6 +31,13 @@ const globeStyle: StyleSpecification = {
       paint: { "fill-color": "#fff5df", "fill-antialias": false },
     },
     {
+      id: "selection",
+      source: "countries",
+      type: "fill",
+      filter: ["==", ["get", "code"], ""],
+      paint: { "fill-color": "#ed9852" },
+    },
+    {
       id: "boundaries",
       source: "countries",
       type: "line",
@@ -37,8 +47,17 @@ const globeStyle: StyleSpecification = {
 };
 
 export default function Globe() {
+  const [selected, setSelected] = useState("");
+  const mapRef = useRef<GlobeMap | null>(null);
+  const country = countryNames[selected];
   const containerRef = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "unavailable">("loading");
+
+  useEffect(() => {
+    if (status === "ready") {
+      mapRef.current?.setFilter("selection", ["==", ["get", "code"], selected]);
+    }
+  }, [selected, status]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -91,6 +110,11 @@ export default function Globe() {
           }
         };
 
+        mapRef.current = map;
+        map.on("click", "land", ({ features }) => {
+          const code = features?.[0]?.properties.code;
+          if (Object.hasOwn(countryNames, code)) setSelected(code);
+        });
         map.on("zoomend", loadDetail);
         map.touchZoomRotate.disableRotation();
         map.addControl(new NavigationControl({ showCompass: false }), "bottom-right");
@@ -111,31 +135,63 @@ export default function Globe() {
 
     return () => {
       disposed = true;
+      mapRef.current = null;
       detailRequest.abort();
       map?.remove();
     };
   }, []);
 
   return (
-    <figure className="globe">
-      <div className="globe-stage">
-        <div
-          className="globe-map"
-          ref={containerRef}
-          aria-hidden={status !== "ready"}
-        />
-        {status !== "ready" && (
-          <p className="globe-status" role="status">
-            {status === "loading"
-              ? "地球儀を読み込んでいます。"
-              : "地球儀を表示できません。WebGL が有効なブラウザーでお試しください。"}
-          </p>
-        )}
-      </div>
-      <figcaption className="globe-caption">
-        <p>ドラッグ、または 2 本指で移動。ピンチや ＋／− で拡大・縮小。</p>
-        <small>地図データ <span lang="en">Natural Earth</span></small>
-      </figcaption>
-    </figure>
+    <>
+      <figure className="globe">
+        <div className="globe-stage">
+          <div
+            className="globe-map"
+            ref={containerRef}
+            aria-hidden={status !== "ready"}
+          />
+          {status !== "ready" && (
+            <p className="globe-status" role="status">
+              {status === "loading"
+                ? "地球儀を読み込んでいます。"
+                : "地球儀を表示できません。WebGL が有効なブラウザーでお試しください。"}
+            </p>
+          )}
+        </div>
+        <figcaption className="globe-caption">
+          <p>タップで選択。ドラッグまたは 2 本指で移動。ピンチや ＋／− で拡大・縮小。</p>
+          <small>地図データ <span lang="en">Natural Earth</span></small>
+        </figcaption>
+      </figure>
+      <section className="country-panel" aria-label="国と地域">
+        <label htmlFor="country">国・地域を選ぶ</label>
+        <select
+          id="country"
+          value={selected}
+          onChange={(event) => setSelected(event.target.value)}
+        >
+          <option value="">未選択</option>
+          {Object.entries(countryNames).map(([code, [name, english]]) => (
+            <option key={code} value={code}>{name} / {english}</option>
+          ))}
+        </select>
+        <div aria-live="polite" aria-atomic="true">
+          {country && (
+            <article className="country-card">
+              <h2>{country[0]} <span lang="en">{country[1]}</span></h2>
+              {selected === "CAN" && (
+                // Provisional excerpt from the owner's Canada note until WE-06.
+                <dl>
+                  <dt>首都</dt><dd>オタワ</dd>
+                  <dt>人口（2025年）</dt><dd>4,150万人</dd>
+                  <dt>公用語</dt><dd>英語・フランス語</dd>
+                </dl>
+              )}
+              <button type="button" onClick={() => setSelected("")}>選択解除</button>
+            </article>
+          )}
+        </div>
+      </section>
+    </>
   );
 }

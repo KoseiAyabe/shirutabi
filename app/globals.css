@@ -82,3 +82,64 @@ h1 {
 .globe-caption p {
   margin: 0;
 }
+
+.country-panel {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+.country-panel label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.country-panel select,
+.country-card button {
+  min-height: 44px;
+  border: 1px solid #9eb7ae;
+  border-radius: 0.6rem;
+  background: white;
+  color: inherit;
+  font: inherit;
+  padding-inline: 0.6rem;
+}
+
+.country-panel select {
+  width: 100%;
+}
+
+.country-card {
+  background: #f1f5ef;
+  padding: 0.875rem;
+  border-radius: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.country-card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.country-card span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.country-card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  margin: 0.5rem 0 0;
+}
+
+.country-card dd {
+  margin: 0;
+}
+
+.country-card button {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+}

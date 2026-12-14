@@ -16,6 +16,8 @@ npm run dev -- --hostname 127.0.0.1
 
 ブラウザーで [http://127.0.0.1:3000/](http://127.0.0.1:3000/) を開きます。明るい青の海と淡い象牙色の陸地を描いた地球儀が表示されます。マウスでドラッグすると回転します。タッチ画面では 2 本指で移動し、ピンチで拡大・縮小できます。1 本指はページのスクロールに使えます。拡大・縮小ボタンも利用できます。WebGL を利用できない場合は、地図の位置に案内が表示されます。
 
+地球儀の国をタップまたはクリックすると、選択した国をオレンジ色で強調し、地図の下にカードを表示します。小さな国や地域は一覧からも選べます。現在の縮尺に形状がない場合もカードを表示できます。カナダの基本情報は提供された原稿からの暫定抜粋です。
+
 ## 型チェックと静的ビルド
 
 開発サーバーを `Ctrl+C` で停止し、以下を実行します。
@@ -31,16 +33,16 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory out
 
 ## 地図データ
 
-Natural Earth Vector のリリースタグ `v5.1.2` に含まれる Admin 0 – Countries（両縮尺ともデータセット版 5.1.1）を使っています。形状はそのままに、不要な属性とコレクションのメタデータを除いて `public/data/` に同梱しています。Natural Earth の標準データは実効支配に基づく境界を表示します。[パブリックドメイン利用条件](https://www.naturalearthdata.com/about/terms-of-use/)
+Natural Earth Vector のリリースタグ `v5.1.2` に含まれる Admin 0 – Countries（両縮尺ともデータセット版 5.1.1）を使っています。形状はそのままに、選択用の ADM0_A3 を code として残し、ほかの属性とコレクションのメタデータを除いて `public/data/` に同梱しています。Natural Earth の標準データは実効支配に基づく境界を表示します。[パブリックドメイン利用条件](https://www.naturalearthdata.com/about/terms-of-use/)
 
 | 縮尺 | 読み込み | 地物数 | 非圧縮 | gzip（レベル 6） | 出典 |
 | --- | --- | ---: | ---: | ---: | --- |
-| 1:110m | 初回 | 177 | 257,054 B | 93,887 B | [GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson) · [版](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/110m_cultural/ne_110m_admin_0_countries.VERSION.txt) |
-| 1:50m | ズーム 3 以上に到達後 | 242 | 2,276,572 B | 826,254 B | [GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_0_countries.geojson) · [版](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/50m_cultural/ne_50m_admin_0_countries.VERSION.txt) |
+| 1:110m | 初回 | 177 | 259,178 B | 95,048 B | [GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson) · [版](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/110m_cultural/ne_110m_admin_0_countries.VERSION.txt) |
+| 1:50m | ズーム 3 以上に到達後 | 242 | 2,279,476 B | 828,137 B | [GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_admin_0_countries.geojson) · [版](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/50m_cultural/ne_50m_admin_0_countries.VERSION.txt) |
 
-詳しい境界を読み込んでいる間も地球儀を操作できます。取得に失敗した場合は、そのまま 1:110m の境界を表示します。gzip の列は配信時に圧縮する場合の比較値です。
+国・地域の一覧は 1:50m の NAME_JA と NAME_EN を使用し、両縮尺の ADM0_A3 を共通キーにしています。詳しい境界を読み込んでいる間も地球儀を操作できます。取得に失敗した場合は、そのまま 1:110m の境界を表示します。gzip の列は配信時に圧縮する場合の比較値です。
 
 同梱 GeoJSON の SHA-256
 
-- 1:110m `3a4c126b58cc44b341ea16b7f9ad49872105de3462e3a9a8c58b8bd4291d3fbb`
-- 1:50m `13d7b9708ac9ea3fca69e25dff5cd158c95091bba3bca6b718e37eccfe448ac2`
+- 1:110m `e3de38b78a62cb87979f9805d72fe2237a0f639124c0cedabd7d3ad4689e90d4`
+- 1:50m `f835f3da1bbf56b856f550b519e241b6da1174d9ff2562707d16061f9c632279`

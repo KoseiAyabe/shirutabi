@@ -9,9 +9,6 @@ export default function Home() {
   return (
     <main>
       <h1 lang="en">World Explorer</h1>
-      {articles.map(({ slug, name }) => (
-        <a className="country-article-link" key={slug} href={`/countries/${slug}/`}>{name}の記事を読む →</a>
-      ))}
       <Globe articles={articles} />
     </main>
   );

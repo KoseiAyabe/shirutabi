@@ -49,7 +49,7 @@ Natural Earth Vector のリリースタグ `v5.1.2` に含まれる Admin 0 – 
 
 ## 国の記事を追加
 
-[コピー用テンプレート](templates/country.md) を `content/countries/<iso2>.md` にコピーします。ファイル名は ISO 3166-1 alpha-2 の小文字、YAML の `iso2` は同じコードの大文字です。コード編集や国別の画像・地図ファイルは不要です。 `npm run build` で `/countries/<iso2>/` に静的出力します。ホームのリンクは自動で追加され、地球儀との ID が一致する場合はその国のカードにも表示されます。原稿を削除して再ビルドすると記事とリンクは消えます。
+[コピー用テンプレート](templates/country.md) を `content/countries/<iso2>.md` にコピーします。ファイル名は ISO 3166-1 alpha-2 の小文字、YAML の `iso2` は同じコードの大文字です。コード編集や国別の画像・地図ファイルは不要です。 `npm run build` で `/countries/<iso2>/` に静的出力します。トップには記事リンクを全件並べず、地球儀との ID が一致する場合に、地球儀または国検索で選んだ国のカードに記事リンクを表示します。原稿を削除して再ビルドすると記事とリンクは消えます。
 
 必須項目は `iso2`、`name`、作成日 `created`（YYYY-MM-DD）、本文の最初の H1 です。 `iso3` を指定すると同じコードの Natural Earth 地物に接続します。異なる場合だけ `mapId` に `app/countries.json` のキーを指定します。対応する粗い境界がない国は位置図なしで表示します。国旗は ISO2 から FlagCDN を使用します。
 

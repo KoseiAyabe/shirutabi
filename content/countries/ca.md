@@ -21,7 +21,7 @@ area:
   note: 海域を除く総面積。日本の約26倍。
 travel:
   difficulty: 2
-  context: 日本から主要都市への短期観光を想定した編集上の目安です。
+  context: 日本から主要都市への短期観光を想定した目安です。
   reasons:
     - label: 言語
       text: 英語は公用語の一つ。ケベック州ではフランス語が中心です。
@@ -311,4 +311,4 @@ Canada is the second-largest country in the world by total area. Its capital is 
 - [外務省・カナダ](https://www.mofa.go.jp/mofaj/area/canada/)
 - [外務省・海外安全ホームページ](https://www.anzen.mofa.go.jp/)
 
-本ファイルは過去のノートの全文転記ではなく、既存の学習フォーマットに沿った再構成版です。人口・経済・旅行費は概算であり、2026年12月の最新統計や安全情報をオンラインで検証したものではありません。updated_at はファイル作成日を示します。
+人口・経済・旅行費の数値は概算です。渡航前に最新の安全情報を確認してください。

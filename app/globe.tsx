@@ -1,5 +1,6 @@
 "use client";
 
+import { populationLabel, type CountrySummary } from "./countries/note-types";
 import { useEffect, useRef, useState } from "react";
 import type { GeoJSONSource, Map as GlobeMap, StyleSpecification } from "maplibre-gl";
 
@@ -76,11 +77,12 @@ const globeStyle: StyleSpecification = {
   ],
 };
 
-export default function Globe() {
+export default function Globe({ articles }: { articles: CountrySummary[] }) {
   const [destination, setDestination] = useState("");
   const [selected, setSelected] = useState("");
   const mapRef = useRef<GlobeMap | null>(null);
   const country = countryNames[selected];
+  const article = articles.find(({ mapId }) => mapId === selected);
   const containerRef = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "unavailable">("loading");
 
@@ -228,13 +230,18 @@ export default function Globe() {
           {country && (
             <article className="country-card">
               <h2>{country[0]} <span lang="en">{country[1]}</span></h2>
-              {selected === "CAN" && (
-                // Provisional excerpt from the owner's Canada note until WE-06.
-                <dl>
-                  <dt>首都</dt><dd>オタワ</dd>
-                  <dt>人口（2025年）</dt><dd>4,150万人</dd>
-                  <dt>公用語</dt><dd>英語・フランス語</dd>
-                </dl>
+              {article && (
+                <>
+                  {(article.capital || article.population) && (
+                    <dl>
+                      {article.capital && <><dt>首都</dt><dd>{article.capital}</dd></>}
+                      {article.population && (
+                        <><dt>人口（{article.population.year}年）</dt><dd>{populationLabel(article.population.value)}</dd></>
+                      )}
+                    </dl>
+                  )}
+                  <a className="country-article-link" href={`/countries/${article.slug}/`}>{article.name}の記事を読む →</a>
+                </>
               )}
               <button type="button" onClick={() => {
                 setDestination("");

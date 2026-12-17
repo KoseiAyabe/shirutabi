@@ -1,27 +1,15 @@
 import { useRef, useState } from "react";
 import countries from "./countries.json";
+import { buildCountrySearch } from "./country-display-names";
 
-function normalize(text: string) {
-  return text.normalize("NFKC").trim().toLowerCase();
-}
-
-const entries = Object.entries(countries).map(([code, [name, english]]) => ({
-  code,
-  name,
-  english,
-  terms: [normalize(name), normalize(english)],
-}));
+const search = buildCountrySearch(countries);
 
 export default function CountrySearch({ onConfirm }: { onConfirm: (code: string) => void }) {
   const [query, setQuery] = useState("");
   const [index, setIndex] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const list = useRef<HTMLUListElement>(null);
-  const term = normalize(query);
-  const results = term
-    ? entries.filter(({ terms }) => terms.some((name) => name.includes(term)))
-        .sort((a, b) => Number(b.terms.includes(term)) - Number(a.terms.includes(term)))
-    : [];
+  const results = search(query);
   const active = results[index];
 
   function clear() {
@@ -48,7 +36,7 @@ export default function CountrySearch({ onConfirm }: { onConfirm: (code: string)
         aria-controls="country-results"
         aria-expanded={results.length > 0}
         aria-activedescendant={active && "option-" + active.code}
-        placeholder="例：カナダ、Canada"
+        placeholder="例：アメリカ、USA、カナダ"
         value={query}
         onChange={(event) => {
           if (list.current) list.current.scrollTop = 0;
@@ -73,7 +61,7 @@ export default function CountrySearch({ onConfirm }: { onConfirm: (code: string)
           }
         }}
       />
-      <div hidden={!term}>
+      <div hidden={!query.trim()}>
         <div role="status">
           {results.length ? results.length + " 件" : "該当する国・地域がありません"}
         </div>

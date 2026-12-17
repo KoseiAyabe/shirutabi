@@ -7,6 +7,7 @@ import type { GeoJSONSource, Map as GlobeMap, StyleSpecification } from "maplibr
 import CountrySearch from "./country-search";
 import targets from "./targets.json";
 import countries from "./countries.json";
+import { mapDisplayEnglish, mapDisplayName } from "./country-display-names";
 
 const destinations: Record<string, number[]> = targets;
 const countryNames: Record<string, string[]> = countries;
@@ -229,7 +230,7 @@ export default function Globe({ articles }: { articles: CountrySummary[] }) {
         <div aria-live="polite" aria-atomic="true">
           {country && (
             <article className="country-card">
-              <h2>{country[0]} <span lang="en">{country[1]}</span></h2>
+              <h2>{mapDisplayName(selected, country[0])} <span lang="en">{mapDisplayEnglish(selected, country[1])}</span></h2>
               {article && (
                 <>
                   {(article.capital || article.population) && (

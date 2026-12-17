@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
 import mapCountries from "../countries.json";
+import { articleDisplayName } from "../country-display-names";
 import type { CountrySummary, Fact, Sight, Travel } from "./note-types";
 
 const directory = join(process.cwd(), "content", "countries");
@@ -118,8 +119,8 @@ function readNote(filename: string): Note {
   if (sights.filter(({ photo }) => photo).length > 4) return fail("sights (at most four photos)");
 
   return {
-    slug, iso3, mapId, title, created, travel, sights, markdown,
-    name: string(data.name, "name"),
+    slug, iso3, mapId, created, travel, sights, markdown,
+    ...articleDisplayName(slug, string(data.name, "name"), title),
     region: optional(data.region, "region"),
     capital: optional(data.capital, "capital"),
     population: fact(data.population, "population"),

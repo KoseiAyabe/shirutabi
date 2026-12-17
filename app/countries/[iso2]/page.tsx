@@ -3,6 +3,7 @@ import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { readNotes } from "../notes";
 import { populationLabel } from "../note-types";
+import { formatCountryMarkdown } from "../markdown-format";
 import { presentNote, sections } from "../presentation";
 import Locator from "../locator";
 import { CountryFlag, TourismGallery } from "./tourism-media";
@@ -80,7 +81,7 @@ export default async function CountryPage(props: CountryPageProps) {
         <div className="article-body">
           {!note.markdown.split(/\r?\n/).includes("## 国旗") && <CountryFlag iso2={note.slug} name={note.name} />}
           <Markdown
-            remarkPlugins={[remarkGfm, presentNote]}
+            remarkPlugins={[remarkGfm, formatCountryMarkdown, presentNote]}
             skipHtml
             components={{
               img: () => null,

@@ -242,8 +242,14 @@
 }
 
 .article-flag {
-  max-width: 15rem;
+  max-width: min(100%, clamp(15rem, 46vw, 26rem));
   margin-block: 0.75rem 1rem;
+}
+
+@media (max-width: 619px) {
+  .article-flag {
+    max-width: 100%;
+  }
 }
 
 .article-media {
@@ -254,8 +260,9 @@
 }
 
 .article-media-flag {
-  aspect-ratio: 2 / 1;
-  box-shadow: inset 0 0 0 1px #c7d9cd;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: transparent;
 }
 
 .article-media img {
@@ -266,6 +273,7 @@
 }
 
 .article-media-flag img {
+  height: auto;
   object-fit: contain;
 }
 

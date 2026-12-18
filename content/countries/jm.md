@@ -24,25 +24,41 @@ travel:
     - label: "言語"
       text: "英語。"
     - label: "治安"
-      text: "リゾートと都市部では事情が異なる。夜間の移動手段は事前に手配。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "外務省はキングストン、モンテゴベイなどを含む4県をレベル2、その他をレベル1としています。観光地でも移動範囲は要確認です。"
+      source: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_249.html"
     - label: "アクセス"
-      text: "2026年7月2日時点の情報：直行便は一般的ではなく、アメリカ、カナダ、メキシコなどを経由してキングストンまたはモンテゴベイへ向かうのが基本です。最新の運航状況は航空会社で確認してください。"
+      text: "北岸へは米国経由でイアン・フレミング国際空港（OCJ）に入る選択肢があります。モデルプランは同空港の往復が取れる場合のみ。"
 sights:
+  - name: "ダンズリバー滝"
+    description: "小さな段をいくつも重ねながら、川がカリブ海へ流れ込む滝。水に入らなくても、園内の歩道や展望箇所から見学できます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Jamaica_Ocho_Rios_Dunn%27s_River_Falls_1.jpg/960px-Jamaica_Ocho_Rios_Dunn%27s_River_Falls_1.jpg"
+      alt: "森の中の白い岩段を流れ落ちるダンズリバー滝"
+      source: "https://commons.wikimedia.org/wiki/File:Jamaica_Ocho_Rios_Dunn%27s_River_Falls_1.jpg"
+  - name: "ポートアントニオ"
+    description: "東のポートランド県にある港町。近郊のフレンチマンズ・コーブでは、木々に囲まれた淡水の川が小さな砂浜を抜けて海へ注ぎます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Frenchman%27s_Cove_%2832306710322%29.jpg/960px-Frenchman%27s_Cove_%2832306710322%29.jpg"
+      alt: "木々と水に囲まれたフレンチマンズ・コーブの砂浜"
+      source: "https://commons.wikimedia.org/wiki/File:Frenchman%27s_Cove_%2832306710322%29.jpg"
+  - name: "ブルーマウンテン"
+    description: "島の東に連なる山地。海沿いとは気温が違い、斜面にはコーヒー農園が点在します。ブルー・アンド・ジョン・クロウ・マウンテンズは自然と歴史の双方で世界遺産です。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/A_view_from_the_Blue_Mountains.jpg/960px-A_view_from_the_Blue_Mountains.jpg"
+      alt: "ブルーマウンテンの幾重にも連なる緑の稜線"
+      source: "https://commons.wikimedia.org/wiki/File:A_view_from_the_Blue_Mountains.jpg"
+  - name: "ネグリル"
+    description: "島の西端の海岸。穏やかな白砂の範囲と岩場が同じ海岸線にあります。西側の一部は外務省レベル2の県に当たり、下の旅程には含めません。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Negril_Jamaica_2007-09.jpg/960px-Negril_Jamaica_2007-09.jpg"
+      alt: "ネグリルの海岸線と奥に伸びる砂浜"
+      source: "https://commons.wikimedia.org/wiki/File:Negril_Jamaica_2007-09.jpg"
   - name: "キングストン"
     description: "ボブ・マーリー博物館、音楽文化、ナイトライフ、ブルーマウンテン観光の拠点。"
-  - name: "ブルーマウンテン"
-    description: "コーヒー農園、山岳景観、ハイキングで有名。"
   - name: "モンテゴベイ"
     description: "代表的なリゾート都市。空港もあり、ビーチやホテルが多いです。"
-  - name: "ネグリル"
-    description: "長い白砂ビーチと夕日で有名。"
   - name: "オーチョリオス"
     description: "ダンズリバー滝、洞窟、クルーズ観光の拠点。"
-  - name: "ダンズリバー滝"
-    description: "滝を登るアクティビティで有名な定番スポット。"
-  - name: "ポートアントニオ"
-    description: "自然が豊かで、ブルーラグーンや静かなビーチが魅力。"
   - name: "ナインマイル"
     description: "ボブ・マーリーゆかりの村。"
   - name: "ローズホール・グレートハウス"
@@ -55,13 +71,13 @@ sights:
 
 # ジャマイカ｜Jamaica
 
+北岸のオーチョリオスでは、白い岩段を伝った川がそのままカリブ海へ流れ込みます。東へ目を移すと、雲を抱えたブルーマウンテンの斜面にコーヒー農園。海、川、山の距離が近いのが、この島の面白さです。
+
 ## 文化・食事
 
-・食文化：ジャークチキン、アキー＆ソルトフィッシュ、カリーゴート、ライス・アンド・ピーズ、パティ、プランテン、ラム酒、ブルーマウンテンコーヒーなど。  
-・宗教・価値観：キリスト教が中心ですが、ラスタファリ運動も音楽、思想、ファッション、食文化に大きな影響を与えています。  
-・スポーツ：陸上短距離が世界的に強く、クリケット、サッカーも人気です。  
-・音楽・伝統：レゲエ、スカ、ロックステディ、ダンスホールの発祥地。音楽はジャマイカを覚えるうえで最重要です。  
-・言語文化：英語が公用語ですが、パトワは日常会話や音楽で強い存在感があります。
+ジャークチキンは、オールスパイスや唐辛子などで味を付け、火で焼いた香りが魅力。アキー＆ソルトフィッシュは、熟した果実の可食部分と塩漬けの魚を合わせた料理です。日中に軽く食べるなら、スパイスの効いた具を包んで焼くパティ。ライス・アンド・ピーズの「ピーズ」は、豆を使った炊き込みご飯のことです。
+
+[ユネスコの無形文化遺産になったレゲエ](https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398)は、心地よい裏拍だけでなく、社会や暮らしについて語る歌詞にも耳を傾けたい音楽。英語が公用語ですが、日常の会話や歌ではジャマイカ・パトワも聞こえます。コーヒーで知られる東部山地には、奴隷制から逃れた人々が築いたマルーンの歴史も残っています。
 
 ## 観光地
 
@@ -101,13 +117,11 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 12月〜4月の乾季。ビーチ、音楽、自然観光がしやすい時期です。
+[ジャマイカ観光局](https://www.visitjamaica.com/experiences/natural-wonders/waterfalls-rivers/)による季節の目安は、**12月〜4月が乾季、5月〜11月が雨の多い時期**。降水量が少なめでも、海の波や川の状況がいつも穏やかとは限りません。
 
-・沿岸部：モンテゴベイ、ネグリル、オーチョリオスなどは暑く、カリブ海らしいリゾート気候です。  
-・キングストン周辺：南東部にあり、暑く乾燥気味の日もあります。都市観光と音楽文化の中心です。  
-・ブルーマウンテン周辺：標高が高く、涼しく雨も多めです。コーヒー農園やハイキングに向いています。  
-・北海岸：リゾート地が多く、海、滝、洞窟観光が人気です。  
-・雨季・ハリケーン：5月〜11月ごろは雨やハリケーンの影響に注意が必要です。
+- 北岸：海と滝を組み合わせやすい乾季が初回の候補。滝は増水で体験内容が変わるので、海と滝を入れ替えられる日を一つ設けると安心。
+- 東部の山あい・ポートランド県：濡れた緑が景色の魅力でもあります。標高の高い場所は海辺より冷え、雲で展望が隠れる日もあります。
+- 6月〜11月は[大西洋のハリケーンシーズン](https://www.nhc.noaa.gov/climo/)。雨量だけでなく、便・停電・海のアクティビティの変更まで見込んでおきます。
 
 ## 特徴
 
@@ -122,21 +136,35 @@ sights:
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+**安全情報（2026年12月18日確認）：** [日本外務省](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_249.html)はセント・アンドリュー（キングストンを含む）、セント・キャサリン、セント・ジェームズ（モンテゴベイ）、ウェストモアランドの4県をレベル2、その他をレベル1としています。レベル1でも夜の徒歩移動や流しの車は避け、宿に事前送迎を相談します。下の例はレベル2の空港や地区を経由しない条件付きです。
 
-### 旅行モデルルート
+### モデルプラン：北岸の一つの町に泊まる6日5泊
 
-・初回向け：モンテゴベイ → ネグリル → オーチョリオス → キングストン  
-ビーチ、滝、音楽文化、都市をバランスよく楽しめます。
+[航空会社のマイアミ〜イアン・フレミング国際空港（OCJ）便](https://www.aa.com/en-us/flights-from-miami-to-ocho-rios)を往復で確保できる場合の、オーチョリオス滞在例。米国経由の入国要件も事前に確認し、便が取れない場合はこの旅程を前提に予約しません。
 
-・自然重視：キングストン → ブルーマウンテン → ポートアントニオ → リーチフォールズ  
-山、コーヒー、滝、静かな海を楽しむルートです。
+| 日 | 過ごし方 |
+|---|---|
+| 1日目 | OCJに到着。事前手配した送迎で宿へ。初日は移動だけ。 |
+| 2日目 | ダンズリバー滝へ。濡れた岩を登らず、遊歩道から眺めても楽しめます。 |
+| 3日目 | オーチョリオス・ベイの海辺と昼食。海況が悪ければ宿周辺で過ごす日へ。 |
+| 4日目 | 開園と安全情報を確認できればグリーン・グロット洞窟へ。宿で往復の車を手配。 |
+| 5日目 | 滝や海辺に回せる予備日。遠方へ移動しない。 |
+| 6日目 | 予約した車でOCJへ。 |
 
-・文化重視：キングストン → ボブ・マーリー博物館 → ナインマイル → トレンチタウン → ブルーマウンテン  
-レゲエ、ラスタファリ文化、コーヒー、歴史を深く感じられます。
+### 旅費の目安：106,000〜185,000 JMD
 
-・リゾート重視：モンテゴベイ → ネグリル → オーチョリオス  
-カリブ海ビーチ、オールインクルーシブホテル、滝観光を中心にしたルートです。
+大人1人・個室5泊、オールインクルーシブではない宿と昼間の事前手配送迎を使う試算。国際航空券、乗継地の宿、保険は別です。繁忙期や車の貸切条件で上振れします。
+
+| 項目 | 6日間の目安 |
+|---|---:|
+| 宿（5泊、1泊12,000〜20,000 JMD） | 60,000〜100,000 JMD |
+| 食事・飲み物 | 18,000〜30,000 JMD |
+| 空港往復・現地の送迎 | 16,000〜32,000 JMD |
+| 入場・体験 | 8,000〜15,000 JMD |
+| 予備費 | 4,000〜8,000 JMD |
+| 合計 | 106,000〜185,000 JMD |
+
+**料金例（2026年12月18日確認）：** ダンズリバー滝の非居住者大人は[UDC公表で25 USD](https://udcja.com/attractions/)、オーチョリオス・ベイのビーチは[非居住者大人10 USD](https://udcja.com/ocho-rios-bay-beach-announces-new-entry-fees-effective-february-18-2025/)。[ジャマイカ中銀](https://boj.org.jm/)の12月17日公表の水準（1 USD ≈ 159 JMD）なら両方で約5,600 JMD。車代や現地での換算手数料は含みません。
 
 ## 歴史
 
@@ -180,3 +208,12 @@ Jamaica is an island country in the Caribbean Sea, located south of Cuba and wes
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ダンズリバー滝：[写真・Dr. Thomas Liptak](https://commons.wikimedia.org/wiki/File:Jamaica_Ocho_Rios_Dunn%27s_River_Falls_1.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- ポートアントニオ：[写真・nigel burgher](https://commons.wikimedia.org/wiki/File:Frenchman%27s_Cove_%2832306710322%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ブルーマウンテン：[写真・Dario DeCasseres](https://commons.wikimedia.org/wiki/File:A_view_from_the_Blue_Mountains.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- ネグリル：[写真・Cocoloco](https://commons.wikimedia.org/wiki/File:Negril_Jamaica_2007-09.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。

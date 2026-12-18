@@ -24,22 +24,40 @@ travel:
     - label: "言語"
       text: "スペイン語。"
     - label: "治安"
-      text: "犯罪に加え、抗議活動や移動への影響がないか確認。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "犯罪に加え、抗議活動や移動への影響がないか確認。出発前に外務省の最新情報を確認してください。"
+      source: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_254.html"
     - label: "アクセス"
       text: "2026年6月28日時点の情報：直行便は一般的ではなく、アメリカ、メキシコ、カナダなどを経由してマナグアへ向かうのが基本です。最新の運航状況は航空会社で確認してください。"
   difficulty: 4
 sights:
   - name: "グラナダ"
-    description: "ニカラグア湖畔の美しい植民地都市。カラフルな街並みと教会が有名。"
+    description: "黄色い大聖堂が見える中央広場から、低い家並みを抜けてニカラグア湖へ。町歩きの途中には名物のビゴロンを。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cathedral_of_Granada_at_sunset.jpg/960px-Cathedral_of_Granada_at_sunset.jpg"
+      alt: "夕暮れのグラナダ大聖堂"
+      source: "https://commons.wikimedia.org/wiki/File:Cathedral_of_Granada_at_sunset.jpg"
   - name: "レオン"
-    description: "歴史都市で、レオン大聖堂や革命の歴史を感じられる街。"
+    description: "世界遺産の大聖堂。建物の白い屋根に立つ丸屋根と、その向こうに続く街の屋根が対照的。屋上への公開は現地で確認を。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/View_of_Cathedral_from_Roof_-_Leon_-_Nicaragua_%2831548746806%29.jpg/960px-View_of_Cathedral_from_Roof_-_Leon_-_Nicaragua_%2831548746806%29.jpg"
+      alt: "レオン大聖堂の屋上に並ぶ白い丸屋根"
+      source: "https://commons.wikimedia.org/wiki/File:View_of_Cathedral_from_Roof_-_Leon_-_Nicaragua_%2831548746806%29.jpg"
+  - name: "オメテペ島"
+    description: "コンセプシオンとマデラス、二つの火山からできた湖の島。山に登らなくても、フェリーや湖畔から火山らしい輪郭が見える。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Ometepe_Island_with_Concepcion_Volcano_-_From_Lake_Nicaragua_-_Nicaragua_-_02_%2831712521586%29.jpg/960px-Ometepe_Island_with_Concepcion_Volcano_-_From_Lake_Nicaragua_-_Nicaragua_-_02_%2831712521586%29.jpg"
+      alt: "ニカラグア湖の水面から立ち上がるオメテペ島のコンセプシオン火山"
+      source: "https://commons.wikimedia.org/wiki/File:Ometepe_Island_with_Concepcion_Volcano_-_From_Lake_Nicaragua_-_Nicaragua_-_02_%2831712521586%29.jpg"
+  - name: "アポヨ湖"
+    description: "グラナダとマサヤの近くにある火口湖。湖畔で休んだり、営業中の施設でカヤックを借りたりと、火山を歩かない日に向いている。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Laguna_de_apoyo.jpg/960px-Laguna_de_apoyo.jpg"
+      alt: "森に囲まれたアポヨ湖"
+      source: "https://commons.wikimedia.org/wiki/File:Laguna_de_apoyo.jpg"
   - name: "レオン・ビエホ遺跡"
     description: "旧レオンの遺跡で世界遺産。"
   - name: "マサヤ火山"
-    description: "火口を間近に見られる人気スポット。"
-  - name: "オメテペ島"
-    description: "ニカラグア湖に浮かぶ2つの火山の島。自然、トレッキング、湖畔滞在が魅力。"
+    description: "火口で知られる活火山。入場や見学範囲は火山活動と当局の案内に従う。"
   - name: "サン・フアン・デル・スル"
     description: "太平洋側のサーフィンとビーチの町。"
   - name: "コーン諸島"
@@ -48,21 +66,25 @@ sights:
     description: "コーヒー農園と高原の自然。"
   - name: "ソモト渓谷"
     description: "川と峡谷のアクティビティが楽しめる自然スポット。"
-  - name: "アポヨ湖"
-    description: "火山湖で、グラナダやマサヤからアクセスしやすいリラックススポット。"
 ---
 
 # ニカラグア｜Nicaragua
 
+グラナダの広場から湖のほうへ歩くと、街の先に対岸が見えないほどの水面が広がります。そのニカラグア湖に、二つの火山を背負ったオメテペ島が浮かんでいます。海を二つ持つ中米最大の国ですが、初めての旅なら西側に絞るだけで、白い大聖堂の屋根、色鮮やかな家並み、火口湖と違う風景が見えてきます。
+
 ## 文化・食事
 
-・食文化：ガジョ・ピント、ナカタマル、ケシージョ、ビゴロン、トストーネス、インディオ・ビエホ、コーヒーなど。米、豆、トウモロコシ、チーズ、肉料理がよく使われます。  
-・宗教・価値観：キリスト教文化が強く、家族や地域のつながりを重視する傾向があります。  
-・スポーツ：野球が非常に人気です。サッカー、ボクシングも人気があります。  
-・音楽・伝統：マリンバ、民俗舞踊、詩、宗教行事、祭りが有名です。  
-・地域文化：太平洋側はスペイン語・メスティーソ文化、カリブ海側は英語系クレオール、ガリフナ、ミスキートなど多様な文化が残っています。
+### グラナダでビゴロン、朝はガジョ・ピント
+
+グラナダの名物ビゴロンは、ゆでたユカ芋に、カリッと揚げた豚の皮とキャベツのサラダを合わせた料理。ほくほくしたユカにサラダの酸味が加わり、食べる場所で味の違いも出ます。広場近くの食堂で食べてから、湖のほうへ散歩するのにちょうどいい一皿です。
+
+朝なら、米と豆を炒めたガジョ・ピント。卵やチーズが添えられた簡単な朝食をとり、日差しが強くなる前に街へ出られます。週末には、トウモロコシ生地と肉などの具を葉で包んで蒸すナカタマルも。屋台や食堂が並ぶフリタンガでは、豆や米だけでなく、焼いた肉やプランテンの揚げ物も味わえます。
+
+西側の街とカリブ海側では言語も食卓も異なります。太平洋側だけの旅で知れるのは、ニカラグアの一面。マタガルパのコーヒー産地や東のコーン諸島は、別の旅の目的にできるほど離れています。
 
 ## 観光地
+
+大聖堂を見比べたいグラナダとレオン、火山が湖に浮かぶオメテペ島、森に囲まれたアポヨ湖。アポヨ湖は小さな火口湖で、オメテペ島が浮かぶニカラグア湖とは別です。
 
 ## 世界遺産
 
@@ -102,13 +124,13 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 11月〜4月の乾季。火山、湖、植民地都市、ビーチを巡るならこの時期が動きやすいです。
+**初回の西部中心なら11月〜4月の乾季。** [ニカラグア領土研究所](https://cambioclimatico.ineter.gob.ni/segundacomunicacion.pdf#page=18)によると、太平洋側と北部・中央部はおおむね5月〜10月が雨季、11月〜4月が乾季です。カリブ海側は雨の少ない時期がより短く、全国に同じ予定は当てはめられません。
 
-・太平洋側：マナグア、グラナダ、レオンなど主要都市が多い地域。乾季は暑く乾燥し、観光しやすいです。  
-・中央高原：マタガルパ、ヒノテガなど。標高が高く、コーヒー産地が多く、比較的涼しいです。  
-・カリブ海側：ブルーフィールズ、コーン諸島など。高温多湿で雨が多く、カリブ文化が強い地域です。  
-・ニカラグア湖周辺：グラナダ、オメテペ島など。湖と火山の景色が特徴で、暑さと日差し対策が必要です。  
-・雨季：5月〜10月ごろ。大雨、道路状況、ハリケーン、洪水に注意が必要です。
+| エリア | 過ごし方の目安 |
+|---|---|
+| グラナダ・レオン | 乾季でも昼は暑い。朝に広場と大聖堂を歩き、昼はカフェや屋内へ。 |
+| オメテペ島とアポヨ湖 | 同じ乾季でも湖上の風は日ごとに違う。フェリーや水辺の体験は当日の案内に従い、島は最低2泊を目安に。 |
+| 高原・カリブ海側 | 高原は朝晩に羽織り物があると便利。カリブ海側の島は、海の状況と船や便の運航を別に確認する。 |
 
 ## 特徴
 
@@ -123,21 +145,41 @@ sights:
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+### 8日7泊のモデルプラン：西部の二つの古都と火山島
 
-### 旅行モデルルート
+レオン2泊、グラナダ2泊、オメテペ島2泊。残り1泊を出発前の本土に取ります。島での移動は宿や正規の事業者に相談し、フェリーに遅れても国際線に直結しない日程にします。
 
-・初回向け：マナグア → グラナダ → マサヤ火山 → オメテペ島 → レオン  
-植民地都市、火山、湖、世界遺産をバランスよく見られる王道ルートです。
+| 日 | 行き先・過ごし方 | 宿泊 |
+|---|---|---|
+| 1 | マナグアの空港から手配済みの車でレオンへ。遅い到着便なら空港近くで一泊して翌朝移動。 | レオン |
+| 2 | レオン大聖堂と広場へ。公開中なら屋上から街を見渡し、午後は市内で休む。 | レオン |
+| 3 | 車でグラナダへ。中央広場と大聖堂の周りを歩き、ビゴロンを試す。 | グラナダ |
+| 4 | アポヨ湖へ日帰り。天候が悪ければグラナダの街歩きと入れ替える。 | グラナダ |
+| 5 | サン・ホルヘ港からフェリーでオメテペ島へ。泊まる地区までの車を先に手配。 | オメテペ島 |
+| 6 | 湖畔や集落をゆっくり回る。山頂を目指さなくても、二つの火山を別々の角度から眺められる。 | オメテペ島 |
+| 7 | 午前の便を目安に本土へ。翌朝のフライトに備え、空港近くへ移動。 | マナグア空港周辺 |
+| 8 | 空港へ。夜間の単独移動や、当日朝の島からの乗継は前提にしない。 | — |
 
-・自然重視：グラナダ → アポヨ湖 → オメテペ島 → ソモト渓谷 → マタガルパ  
-湖、火山、渓谷、高原を楽しむルートです。
+大きな移動を先に決め、空港の車、フェリーと島の送迎、宿の順に合わせます。初日の到着が遅い場合は、レオンを1泊に減らして空港周辺に泊まると、夜の長距離移動を避けられます。
 
-・文化重視：レオン → レオン大聖堂 → レオン・ビエホ → グラナダ → マサヤ市場  
-植民地都市、革命の歴史、伝統工芸、教会建築を楽しめます。
+### 旅費の目安：8日7泊で23,000〜41,000 NIO
 
-・リゾート重視：サン・フアン・デル・スル → オメテペ島 → コーン諸島  
-太平洋のサーフ、湖の島、カリブ海のビーチを組み合わせるルートです。
+1人・個室7泊、地元食堂を使い、一部の送迎は乗合を利用する前提。国際線・海外旅行保険・火山登山ガイドは含みません。専用車だけで回ると上限を超えることがあります。
+
+| 費目 | 1人分の目安（NIO） | 前提 |
+|---|---:|---|
+| 宿泊 | 10,500〜17,500 | 個室1泊1,500〜2,500 × 7泊 |
+| 食事・飲み物 | 4,800〜8,800 | 1日600〜1,100 × 8日 |
+| 現地交通 | 4,500〜8,500 | 空港送迎、町間移動、フェリー往復、島内送迎 |
+| 観光・入場 | 1,000〜2,500 | 教会や湖畔施設、短時間のガイドなど |
+| 予備費 | 2,200〜3,700 | 税・手数料や日程変更の余白 |
+| **合計** | **23,000〜41,000** | 国際線・保険・火山登山ガイドは別 |
+
+**運営元の料金例（2026年12月確認）：** [アポヨ湖の Laguna Beach Club](https://www.thelagunabeachclub.com/resort/beach-club-day-pass/)の日帰りは大人6 USD＋税。グラナダからの送迎は別扱いです。宿や体験は米ドル建ての場合もあるので、税と支払通貨を予約時に確認します。
+
+### 渡航・移動の注意
+
+[外務省の危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_254.html)では2026年12月確認時点で全土レベル1。集会やデモには近づかず、特にマナグアでは流しの乗合タクシーを避け、宿などで送迎を手配します。火山の立入規制や船の運航は変わるため、出発前に窓口で確認し、閉鎖中の火口には近づきません。
 
 ## 歴史
 
@@ -182,3 +224,14 @@ Nicaragua is the largest country in Central America, located between Honduras an
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+- 食文化：[ニカラグア観光局](https://www.intur.gob.ni/2023/12/22/conoce-la-gastronomia-nicaraguense-a-traves-de-food-and-travel/)。
+- 世界遺産：[レオン大聖堂](https://whc.unesco.org/en/list/1236/)、[レオン・ビエホ遺跡](https://whc.unesco.org/en/list/613/)。
+
+### 写真クレジット
+
+写真は表示枠（4:3）に合わせて一部がトリミングされます。
+
+- グラナダ：[JacobKlinger / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cathedral_of_Granada_at_sunset.jpg)、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。
+- レオン：[Adam Jones / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_Cathedral_from_Roof_-_Leon_-_Nicaragua_%2831548746806%29.jpg)、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
+- オメテペ島：[Adam Jones / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ometepe_Island_with_Concepcion_Volcano_-_From_Lake_Nicaragua_-_Nicaragua_-_02_%2831712521586%29.jpg)、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)。
+- アポヨ湖：[Zuluniga / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laguna_de_apoyo.jpg)、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。

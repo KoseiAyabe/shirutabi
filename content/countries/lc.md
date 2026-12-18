@@ -24,18 +24,38 @@ travel:
     - label: "言語"
       text: "英語。"
     - label: "治安"
-      text: "スリ・強盗に注意し、街やビーチでの夜間の単独行動は避ける。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "坂道やカーブの多い島。夕方以降の山道と人通りの少ない場所を避け、送迎や帰りの足を先に手配。"
+      source: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_292.html"
     - label: "アクセス"
       text: "2026年7月10日時点の情報：一般的な直行便はなく、アメリカ、カナダ、イギリス、バルバドスなどを経由します。最新の運航状況は航空会社で確認してください。"
   difficulty: 3
 sights:
   - name: "ピトン"
-    description: "グロ・ピトンとプティ・ピトンからなる双子の火山峰。国を象徴する景観です。"
+    description: "海から立ち上がるグロ・ピトンとプティ・ピトン。山頂を目指さなくても、スフリエール側から見ると海岸との高低差が伝わる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg/960px-The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg"
+      alt: "夕空を背に並ぶ2つのピトンと手前のヤシ"
+      source: "https://commons.wikimedia.org/wiki/File:The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg"
+  - name: "サルファー・スプリングス"
+    description: "スフリエール近郊に蒸気や熱水が湧き出る地熱地帯。火山見学と泥湯は別の体験なので、入口で希望の組み合わせを確認。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/STLUC-sulf-spr.jpg/960px-STLUC-sulf-spr.jpg"
+      alt: "地面から蒸気が立ち上るサルファー・スプリングス"
+      source: "https://commons.wikimedia.org/wiki/File:STLUC-sulf-spr.jpg"
+  - name: "マリゴ湾"
+    description: "小さな入り江の奥まで海が入り込み、斜面の緑とヨットが重なる。島の西岸を南北に移動する日の立ち寄り先にしやすい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Saint_Lucia_-_Marigot_Bay.jpg/960px-Saint_Lucia_-_Marigot_Bay.jpg"
+      alt: "マリゴ湾の水辺に並ぶヤシと色鮮やかな小舟"
+      source: "https://commons.wikimedia.org/wiki/File:Saint_Lucia_-_Marigot_Bay.jpg"
+  - name: "ピジョン・アイランド国立公園"
+    description: "北部ロドニー湾の入口にある史跡。フォート・ロドニー跡の坂を上ると、リゾートの並ぶ湾を海側から眺められる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/St._Lucia_-_Pigeon_Island_from_Fort_Rodney.jpg/960px-St._Lucia_-_Pigeon_Island_from_Fort_Rodney.jpg"
+      alt: "フォート・ロドニーから見下ろしたピジョン・アイランド"
+      source: "https://commons.wikimedia.org/wiki/File:St._Lucia_-_Pigeon_Island_from_Fort_Rodney.jpg"
   - name: "スフリエール"
     description: "ピトン、温泉、滝、農園観光の拠点となる歴史的な町。"
-  - name: "サルファー・スプリングス"
-    description: "火山性の蒸気、泥風呂、温泉を体験できる場所。"
   - name: "テット・ポール・ネイチャー・トレイル"
     description: "比較的短いハイキングで、ピトンと海の絶景を見られます。"
   - name: "アンス・シャスタネ"
@@ -44,10 +64,6 @@ sights:
     description: "2つのピトンの間にある景観の美しいビーチ。"
   - name: "ロドニー湾"
     description: "ホテル、レストラン、マリーナ、ビーチが集まる北部の観光拠点。"
-  - name: "ピジョン・アイランド国立公園"
-    description: "要塞跡、丘、海岸景観が楽しめる歴史・自然スポット。"
-  - name: "マリゴ湾"
-    description: "ヨットが浮かぶ静かで美しい湾。"
   - name: "ダイヤモンド滝植物園"
     description: "植物園、滝、温泉がまとまった人気観光地。"
   - name: "トライユ滝"
@@ -56,17 +72,13 @@ sights:
 
 # セントルシア｜Saint Lucia
 
+海から二つの火山峰が突き出すピトンの景色は、セントルシアを知るいちばんの入口です。スフリエールの近くでは同じ火山の力を蒸気や熱水でも感じられます。北のロドニー湾に移ると、今度は史跡のある岬とビーチ。景色の違う二つの拠点に泊まると、移動そのものが島を知る時間になります。
+
 ## 文化・食事
 
-・**食文化**：グリーンフィグ・アンド・ソルトフィッシュ、ブイヨン、カラルー、ロティ、魚介料理、ココアティー、ラム酒など。青いバナナと塩漬け魚の料理が国民食です。
+英語に加え、フランス語を基盤にしたクレオール語のクウェヨルが日常に残っています。植民地時代に英仏が争った歴史は、英語の公用語とフランス語由来の地名が並ぶ地図にも表れています。
 
-・**宗教・価値観**：キリスト教文化が中心で、家族、地域、教会、祭りが生活に深く関わっています。
-
-・**スポーツ**：クリケット、サッカー、陸上競技、セーリングが人気です。
-
-・**音楽・伝統**：ソカ、カリプソ、ズーク、クウェヨル音楽、スティールパンなど。毎年行われるカーニバルやクレオール文化月間も重要です。
-
-・**文化的特徴**：英語圏でありながら、料理、地名、言語、音楽にはフランス・クレオールの影響が強く残っています。
+名物のグリーン・フィグ＆ソルトフィッシュは、青いバナナと塩漬け魚の組み合わせ。「フィグ」はここではイチジクではなく青いバナナを指します。ホテルの外で食べるなら、カストリーズの市場や、地元向けの昼食店を旅程に入れると土地との距離が縮まります。
 
 ## 観光地
 
@@ -119,17 +131,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 12月〜4月。乾季で晴天が比較的多く、ビーチ、ハイキング、島内観光に適しています。
-
-・**北西部（カストリーズ、ロドニー湾）**：ホテル、港、レストランが多い観光の中心地。年間を通じて暑いですが、乾季は比較的過ごしやすいです。
-
-・**南西部（スフリエール、ピトン周辺）**：山と海が近く、熱帯雨林が広がります。雨が降りやすく、天候が変わりやすい地域です。
-
-・**東海岸**：大西洋に面し、西海岸より波と風が強めです。観光開発は少なく、荒々しい自然景観があります。
-
-・**中央山地**：熱帯雨林と山岳地帯で、沿岸部より涼しく、雨が多いです。
-
-・**季節**：おおむね12月〜5月が乾燥気味、6月〜11月が雨季・ハリケーンシーズンです。年間平均気温は約27℃です。
+- **12〜4月ごろ**：比較的雨が少なく、ピトンの眺望や史跡歩きを組み合わせやすい。繁忙期は宿と車を早めに手配。
+- **5〜11月ごろ**：雨と湿気が増え、6〜11月は大西洋のハリケーンシーズン。山は海岸より雲がかかりやすいので、眺望の日を入れ替えられるようにしておく。
+- 気候の例は[セントルシア観光局](https://stlucia.org/en/blog/saint-lucia-in-january-weather-events-and-what-to-expect/)を参照。海のツアーは当日の条件を確認。
 
 ## 特徴
 
@@ -144,25 +148,29 @@ sights:
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+外務省の[安全対策基礎データ](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_292.html)を2026年12月18日に確認。人通りの少ない場所や夜の徒歩移動を避ける。南部のヘウノラ国際空港（UVF）とカストリーズ付近のジョージ・F・L・チャールズ空港（SLU）は別なので、手配時にコードを見る。
 
-### 旅行モデルルート
+### モデルプラン：南西部と北部を巡る7日間・6泊
 
-・**初回向け**  
-カストリーズ → ロドニー湾 → ピジョン・アイランド → マリゴ湾 → スフリエール → ピトン  
-首都、北部リゾート、歴史、湾、世界遺産を一通り楽しめます。
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜3日目 | スフリエール | UVF到着。ピトンの眺めとサルファー・スプリングスを別の日にも動かせるようにする。 |
+| 4〜5日目 | ロドニー湾 | 西岸の移動日にマリゴ湾へ寄り、翌日はピジョン・アイランドへ。 |
+| 6〜7日目 | UVF側 | 南部へ戻り、早いフライトなら空港近くに前泊。遅い便なら送迎を事前手配。 |
 
-・**自然重視**  
-スフリエール → テット・ポール → グロ・ピトン登山 → サルファー・スプリングス → ダイヤモンド滝  
-火山、山、温泉、滝を中心に巡るルートです。
+### 旅費の目安：2,740〜5,020 XCD
 
-・**文化重視**  
-カストリーズ市場 → モーン・フォーチュン → 地方のカカオ農園 → スフリエール → クレオール料理体験  
-歴史、食文化、農業、クレオール文化を学べます。
+大人1人、個室6泊、7日分の食事、乗り合いと送迎を組み合わせる想定。国際線・保険・高級リゾート・貸切ボートは別。
 
-・**リゾート重視**  
-ロドニー湾 → マリゴ湾 → アンス・シャスタネ → シュガー・ビーチ  
-ビーチ、高級ホテル、シュノーケリング、ピトンの景色を楽しむルートです。
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（6泊） | 1,440〜2,640 XCD |
+| 食費（7日） | 525〜980 XCD |
+| 空港・拠点間・近距離移動 | 500〜850 XCD |
+| 入場・予備費 | 275〜550 XCD |
+| 合計 | 2,740〜5,020 XCD |
+
+[観光局のサルファー・スプリングス案内](https://stlucia.org/en/places-to-visit/sulphur-springs/)と[見学・泥湯の料金表](https://www.sulphurspringstlucia.com/plan-your-visit)を参照。現地入場料と遠方からの送迎付きツアーの料金は別で、滞在先によって送迎の方が高くなりやすい。
 
 ## 歴史
 
@@ -207,3 +215,12 @@ Saint Lucia is a small island country in the eastern Caribbean, located between 
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ピトン：[写真・DavidMPyle](https://commons.wikimedia.org/wiki/File:The_Pitons%2C_Soufriere_district%2C_Saint_Lucia.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+- サルファー・スプリングス：[写真・Bgabel](https://commons.wikimedia.org/wiki/File:STLUC-sulf-spr.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- マリゴ湾：[写真・P. Hughes](https://commons.wikimedia.org/wiki/File:Saint_Lucia_-_Marigot_Bay.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+- ピジョン・アイランド国立公園：[写真・P. Hughes](https://commons.wikimedia.org/wiki/File:St._Lucia_-_Pigeon_Island_from_Fort_Rodney.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。

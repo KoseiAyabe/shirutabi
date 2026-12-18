@@ -19,25 +19,41 @@ area:
   rank: 105
   note: "同表で総面積が確認できる239の国・地域を、丸め前の値で比較。定義の差により他資料と順位が異なる場合があります。"
 travel:
-  context: "日本からの短期観光を想定。旅行難易度は参考値です。渡航前に最新の情報を確認してください。"
+  context: "旅行難易度は平時の参考値。燃料・電力・物資不足のため、現時点では観光を急がないのが無難です。"
   reasons:
     - label: "言語"
       text: "スペイン語。"
     - label: "治安"
-      text: "スリ・置き引きに加え、現金・交通・生活物資の手配に余裕を持つ。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "外務省は全土をレベル1。英国とカナダは不要不急の渡航を控えるよう勧告しています（2026年12月18日閲覧）。"
+      source: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_245.html"
     - label: "アクセス"
-      text: "2026年7月1日時点の情報：直行便は一般的ではなく、メキシコ、カナダ、ヨーロッパなどを経由してハバナへ向かうのが基本です。最新の運航状況は航空会社で確認してください。"
+      text: "燃料不足で減便・運休が発生。日本からの乗継を含め、往復の運航は航空会社で確認が必要です。"
   difficulty: 4
 sights:
   - name: "ハバナ旧市街"
-    description: "植民地時代の建築、広場、要塞、クラシックカーで有名。"
+    description: "ビエハ広場では、石畳を囲む色とりどりの建物にアーケードやバルコニーが見えます。港を守った要塞とあわせると、なぜこの街がカリブ海の交易拠点になったかが分かります。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2012-Plaza_Vieja_Havanna_anagoria.JPG/960px-2012-Plaza_Vieja_Havanna_anagoria.JPG"
+      alt: "ハバナ旧市街のビエハ広場を囲むアーケードと建物"
+      source: "https://commons.wikimedia.org/wiki/File:2012-Plaza_Vieja_Havanna_anagoria.JPG"
   - name: "マレコン"
-    description: "ハバナの海沿いの遊歩道。夕方の散歩に人気。"
+    description: "海と街を隔てる長い防波堤。旧市街の広場とは対照的に視界が開け、陸と海のあいだにハバナの街並みが伸びます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Malecon_Havana.JPG/960px-Malecon_Havana.JPG"
+      alt: "海岸沿いに延びるハバナのマレコン"
+      source: "https://commons.wikimedia.org/wiki/File:Malecon_Havana.JPG"
   - name: "ビニャーレス渓谷"
-    description: "タバコ畑、奇岩、農村風景が美しい世界遺産。"
+    description: "緑の谷から「モゴテ」と呼ばれる石灰岩の丘が立ち上がります。世界遺産として評価されたのは地形だけでなく、タバコ栽培など農業がつくった景観も含めてです。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Vi%C3%B1ales_Valley.jpg/960px-Vi%C3%B1ales_Valley.jpg"
+      alt: "緑のビニャーレス渓谷に並ぶ石灰岩の丘"
+      source: "https://commons.wikimedia.org/wiki/File:Vi%C3%B1ales_Valley.jpg"
   - name: "トリニダ"
-    description: "石畳とカラフルな建物が残る植民地都市。"
+    description: "赤い瓦屋根が山のふもとに広がる古都。砂糖産業で栄えた街の邸宅と、近郊の製糖施設や奴隷制の痕跡を伝えるロス・インヘニオス渓谷は、ひとつの世界遺産です。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Trinidad-Cuba-panorama.jpg/960px-Trinidad-Cuba-panorama.jpg"
+      alt: "赤い瓦屋根のトリニダと背後に広がる山並み"
+      source: "https://commons.wikimedia.org/wiki/File:Trinidad-Cuba-panorama.jpg"
   - name: "バラデロ"
     description: "キューバを代表するビーチリゾート。"
   - name: "シエンフエゴス"
@@ -54,13 +70,13 @@ sights:
 
 # キューバ｜Cuba
 
+ハバナの石畳の広場から海へ出ると、街の前にまっすぐ水平線が広がります。そこから西へ目を移すと、低い農地の中に丸い石灰岩の丘がいくつも浮かぶビニャーレス。港町と農村のこの対比から、細長い島の地理と暮らしが見えてきます。
+
 ## 文化・食事
 
-・食文化：ロパ・ビエハ、モロス・イ・クリスティアーノス、アロス・コン・ポジョ、トストーネス、ユカ、黒豆、豚肉料理、ラム酒、モヒート、ダイキリなど。  
-・宗教・価値観：カトリック、プロテスタント、サンテリアなどが混ざります。家族、音楽、近所のつながりを大切にする文化があります。  
-・スポーツ：野球が非常に人気です。ボクシング、バレーボール、陸上も強いです。  
-・音楽・伝統：ソン、サルサ、ルンバ、マンボ、チャチャチャ、ボレロなど。キューバ音楽はラテン音楽全体に大きな影響を与えました。  
-・街の雰囲気：クラシックカー、カラフルな建物、ライブ音楽、海沿いのマレコンがキューバらしい景色です。
+ほぐした牛肉をトマトや香味野菜と煮込むロパ・ビエハは、ご飯や豆と合わせて味わう家庭料理。モロス・イ・クリスティアーノスは米と黒豆を一緒に炊いたもので、青いプランテンをつぶして揚げるトストーネスは、甘いバナナとは違う食感です。
+
+キューバのルンバは、打楽器のリズムだけではなく、歌、手拍子、踊りの掛け合い。アフリカ由来の文化などを背景に育ち、[ユネスコの無形文化遺産](https://ich.unesco.org/en/RL/rumba-in-cuba-a-festive-combination-of-music-and-dances-and-all-the-practices-associated-01185)にも登録されています。野球は、音楽と並んでキューバの社会を語るときに欠かせない存在です。
 
 ## 観光地
 
@@ -110,13 +126,13 @@ UNESCOによると、キューバには文化遺産7件・自然遺産2件の世
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 11月〜4月の乾季。街歩き、ビーチ、地方都市巡りに向いています。
+季節だけで比べるなら、**11月〜4月が比較的乾燥する時期**。北岸のハバナでは、冬でも寒冷前線の通過時に風が出ます。渓谷の景色と海辺の天気を一緒に考えず、展望と海の予定は別の日でも成り立つようにするのが基本です。
 
-・ハバナ周辺：熱帯性で暑く、乾季は比較的過ごしやすいです。  
-・西部：ビニャーレス渓谷などは緑が多く、タバコ畑とカルスト地形が特徴です。  
-・中央部：トリニダ、シエンフエゴス、サンタクララなどがあり、植民地都市巡りに向いています。  
-・東部：サンティアゴ・デ・クーバ、バラコア周辺は暑く、アフロ・カリブ文化が濃い地域です。  
-・リゾート地：バラデロ、カヨ・ココなどはビーチリゾート気候。雨季やハリケーンに注意が必要です。
+- ハバナ・北岸：乾季は街歩きの負担が軽め。バラデロなどの海辺は、晴れていても風と波で遊泳条件が変わります。
+- ビニャーレス・内陸：雨の前後で丘の輪郭と谷の見通しが大きく変わります。夏の暑い時期は、街歩きや展望にも日中の暑さとにわか雨を見込む必要があります。
+- 6月〜11月：[NOAAの大西洋ハリケーンシーズン](https://www.nhc.noaa.gov/climo/)。乾季・雨季の目安と重なる時期もあり、カレンダーだけで運航や海況は判断できません。
+
+気候の目安は平時のものです。現在の渡航判断については、下の公的情報を優先してください。
 
 ## 特徴
 
@@ -131,21 +147,13 @@ UNESCOによると、キューバには文化遺産7件・自然遺産2件の世
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+**2026年12月18日確認：いまは観光を急がず、状況が改善してから検討を。** [日本外務省](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_245.html)は全土をレベル1（十分注意）。一方、[英国外務省](https://www.gov.uk/foreign-travel-advice/cuba)と[カナダ政府](https://travel.gc.ca/destinations/cuba)は、燃料・電力などの不足を理由に不要不急の渡航を控えるよう勧告しています。
 
-### 旅行モデルルート
+停電だけでなく、断水、通信、医療、空港への移動、航空便にも影響します。リゾートの宿が予約できることと、旅行全体が成り立つことは別です。国際カードが普段どおり使えるとも限らず、宿や移動の費用を単純なペソ換算で見積もると実態をとらえにくくなります。
 
-・初回向け：ハバナ → ビニャーレス → シエンフエゴス → トリニダ → バラデロ  
-街、自然、世界遺産、ビーチをバランスよく楽しめます。
+### モデルプラン・旅費は掲載見送り
 
-・自然重視：ハバナ → ビニャーレス → グランマ号上陸記念国立公園 → アレハンドロ・デ・フンボルト国立公園 → バラコア  
-渓谷、山、海岸地形、熱帯自然を重視するルートです。
-
-・文化重視：ハバナ → サンタクララ → トリニダ → カマグエイ → サンティアゴ・デ・クーバ  
-革命史、植民地都市、音楽、アフロ・キューバ文化を感じられます。
-
-・リゾート重視：ハバナ → バラデロ → カヨ・ココ → カヨ・サンタ・マリア  
-白砂ビーチとカリブ海リゾートを中心にしたルートです。
+今回は、予約を前提とする日程と予算を載せていません。再掲載の判断では、各国政府の勧告に加え、往復便、現地の移動、支払い、保険の適用条件を確認します。上の4か所は島を知るための見どころであり、現在の訪問を勧めるものではありません。
 
 ## 歴史
 
@@ -173,7 +181,7 @@ UNESCOによると、キューバには文化遺産7件・自然遺産2件の世
 ・輸出品：医薬品、ニッケル、タバコ、砂糖、ラム酒、魚介類など。  
 ・経済成長：近年は深刻な低迷が続いています。Reutersは、キューバ経済が5年連続の危機にあり、2024年に1.1%縮小したと報じています。  
 ・経済の特徴：観光収入、海外送金、国家主導経済への依存が大きく、米国制裁、燃料不足、外貨不足、インフラ老朽化の影響を強く受けています。  
-・日本との関係：日本とは外交関係があり、文化交流、医療、防災、開発協力などの関係があります。観光面では日本からの直行便がなく、メキシコやカナダ経由が一般的です。
+・日本との関係：日本とは外交関係があり、文化交流、医療、防災、開発協力などの関係があります。現在の運航事情は上の「旅行情報」を参照してください。
 
 ## 覚えるべき3ポイント
 
@@ -189,4 +197,13 @@ Cuba is the largest island country in the Caribbean, located south of Florida an
 
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
-- 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+- 世界遺産：ユネスコ [ハバナ旧市街](https://whc.unesco.org/en/list/204)、[ビニャーレス渓谷](https://whc.unesco.org/en/list/840)、[トリニダとロス・インヘニオス渓谷](https://whc.unesco.org/en/list/460)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ハバナ旧市街：[写真・Anagoria](https://commons.wikimedia.org/wiki/File:2012-Plaza_Vieja_Havanna_anagoria.JPG)（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）。
+- マレコン：[写真・Maxime Felder](https://commons.wikimedia.org/wiki/File:Malecon_Havana.JPG)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ビニャーレス渓谷：[写真・Severin.stalder](https://commons.wikimedia.org/wiki/File:Vi%C3%B1ales_Valley.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- トリニダ：[写真・acediscovery](https://commons.wikimedia.org/wiki/File:Trinidad-Cuba-panorama.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。

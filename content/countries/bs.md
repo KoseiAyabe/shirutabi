@@ -24,20 +24,36 @@ travel:
     - label: "言語"
       text: "英語。"
     - label: "治安"
-      text: "観光地でも盗難に注意。利用するビーチ・移動先の情報を確認。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "ナッソーなど都市部は強盗などに注意し、暗くなってから人通りの少ない道を歩かない。"
+      source: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_257.html"
     - label: "アクセス"
       text: "2026年7月5日時点の情報：直行便は一般的ではなく、アメリカ、カナダなどを経由してナッソーへ向かうのが基本です。最新の運航状況は航空会社で確認してください。"
   difficulty: 3
 sights:
   - name: "ナッソー"
-    description: "首都。旧市街、港、マーケット、ビーチ観光の中心。"
+    description: "フィンキャッスル砦と、石灰岩を切り開いたクイーンズ・ステアケース。海賊の逸話だけでは見えない、防衛と植民地の労働の歴史が残る首都です。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Fort_Fincastle%2C_Nassau%2C_Bahamas.jpg/960px-Fort_Fincastle%2C_Nassau%2C_Bahamas.jpg"
+      alt: "高台から見たナッソーのフィンキャッスル砦"
+      source: "https://commons.wikimedia.org/wiki/File:Fort_Fincastle%2C_Nassau%2C_Bahamas.jpg"
   - name: "パラダイス島"
-    description: "大型リゾート、ウォーターパーク、ホテルが集まる人気エリア。"
+    description: "ナッソーの対岸。大型リゾートの印象が強い一方で、北岸に出るとキャベッジ・ビーチの長い岸が見えます。海に入るなら、当日の波と旗を先に確認。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BHA_Nassau%2C_Paradise_Island%2C_Cabbage_Beach_001.jpg/960px-BHA_Nassau%2C_Paradise_Island%2C_Cabbage_Beach_001.jpg"
+      alt: "パラダイス島のキャベッジ・ビーチ沿いに建つ家々"
+      source: "https://commons.wikimedia.org/wiki/File:BHA_Nassau%2C_Paradise_Island%2C_Cabbage_Beach_001.jpg"
   - name: "エグズーマ諸島"
-    description: "透明な海、砂州、泳ぐ豚で有名。"
+    description: "浅い海と小島が帯のようにつながる諸島。陸と海の保護区では、白い砂の上に透ける浅瀬と、沖の深い青との境目が鮮やかです。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Highborne_Cay_%28Exuma_Islands%2C_Bahamas%29_1.jpg/960px-Highborne_Cay_%28Exuma_Islands%2C_Bahamas%29_1.jpg"
+      alt: "空から見たエグズーマ諸島のハイボーン・ケイと周囲の浅瀬"
+      source: "https://commons.wikimedia.org/wiki/File:Highborne_Cay_%28Exuma_Islands%2C_Bahamas%29_1.jpg"
   - name: "ハーバー島"
-    description: "ピンクサンドビーチで知られる高級リゾート。"
+    description: "大西洋側のピンク・サンズ・ビーチ。砂の薄い色合いは、光の向きや濡れ具合で変わります。隣のエルーセラ島を経由して渡る小島です。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Pink_Sands_Beach%2C_Harbour_Island_%284236832563%29.jpg/960px-Pink_Sands_Beach%2C_Harbour_Island_%284236832563%29.jpg"
+      alt: "ハーバー島のピンク・サンズ・ビーチ"
+      source: "https://commons.wikimedia.org/wiki/File:Pink_Sands_Beach%2C_Harbour_Island_%284236832563%29.jpg"
   - name: "ディーンズ・ブルーホール"
     description: "ロング島にある有名なブルーホール。フリーダイビングの聖地。"
   - name: "グランドバハマ島"
@@ -50,12 +66,13 @@ sights:
 
 # バハマ｜The Bahamas
 
+バハマの島々はフロリダの南東、キューバの北に散らばっています。カリブ地域の国と呼ばれますが、海域としては大西洋側。飛行機から浅瀬を見ると、海の色だけで水深の違いが分かるほどです。最初の旅なら首都ナッソーと、そこから別の島に渡る一日を分けて考えると、日程が崩れにくくなります。
+
 ## 文化・食事
 
-・食文化：コンク貝料理、コンクサラダ、コンクフリッター、グリルフィッシュ、ライス＆ピーズ、ジョニーケーキ、ラム酒など。  
-・宗教・価値観：キリスト教文化が強く、家族や地域コミュニティを大切にする傾向があります。  
-・スポーツ：クリケット、バスケットボール、陸上競技、セーリングなど。  
-・音楽・伝統：ジャンカヌーというカラフルな仮装パレードと音楽が有名です。カリプソ、レイクン・スクレイプなども特徴的です。
+コンク貝は、細かく切って柑橘で和えるサラダにしたり、生地と合わせてフリッターにしたり。同じ食材でも、歯ごたえと香りが違います。魚料理に豆と米のピース・アンド・ライスを添えるのも定番です。
+
+[ジャンカヌー](https://www.bahamas.com/es/pressroom/junkanoo-when-a-bahamian-december-beats-loudest)は、仮装したグループが太鼓やカウベルを鳴らし街を進む行事。年末年始のナッソーでは、昼間の港の印象とはまるで違う賑わいが見られます。開催日は年ごとの公式案内で確認します。
 
 ## 観光地
 
@@ -96,13 +113,11 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 12月〜4月。乾季で気温も比較的快適、ビーチや島巡りに向いています。
+冬〜春は街歩きと海を組み合わせやすい時期。北寄りにあるナッソーやハーバー島では、冬でも風の強い日は水から上がると冷えます。南側の島でも風向きと海岸の向きで海況が変わるので、島名よりその日の波を優先します。
 
-・ナッソー / ニュープロビデンス島：温暖な亜熱帯〜熱帯性気候。観光インフラが整っています。  
-・グランドバハマ島：フリーポートがあり、ビーチ、自然保護区、洞窟観光が楽しめます。  
-・エグズーマ諸島：透明度の高い海、砂州、島巡りで有名。日差しが強いです。  
-・アバコ諸島：セーリング、マリーナ、静かなリゾートが多い地域。  
-・南部の島々：観光客が少なく、よりローカルで静かな雰囲気。ハリケーン期は注意が必要です。
+- ナッソー：冬〜春は予約が混みやすい。海が荒れても、市街の砦や博物館に切り替えられます。
+- エグズーマ・ハーバー島：浅瀬の見え方は潮と日差し次第。船の日程に余裕を持たせ、海の日を帰国前夜に置かない。
+- 6月〜11月は[大西洋のハリケーンシーズン](https://www.nhc.noaa.gov/climo/)。島間便や連絡船の欠航時に替えが利くかも予約前に確認します。
 
 ## 特徴
 
@@ -116,21 +131,33 @@ sights:
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+[外務省の安全対策](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_257.html)と[カナダ政府の渡航情報](https://travel.gc.ca/destinations/bahamas)を2026年12月18日に確認。ナッソーでは暗くなってから人気のない道を歩かず、宿を通じて正規送迎を手配。島間移動は[バハマ観光局の案内](https://www.bahamas.com/getting-here/getting-around)を起点に、運航日と帰りの便を先に確認します。
 
-### 旅行モデルルート
+### モデルプラン：ナッソー1拠点の6日5泊
 
-・初回向け：ナッソー → パラダイス島 → エグズーマ日帰り / 1泊 → ハーバー島  
-定番のリゾート、透明な海、島巡りを楽しむルートです。
+| 日 | 過ごし方 |
+|---|---|
+| 1日目 | NASに到着。送迎でニュープロビデンス島の宿へ。 |
+| 2日目 | 午前は首都の中心部とフィンキャッスル砦、午後は海賊博物館。 |
+| 3日目 | パラダイス島へ。日帰りにして、宿は移さない。 |
+| 4日目 | 天候が整えばエグズーマの日帰り船。長時間の船が合わなければ島内で過ごす。 |
+| 5日目 | 前日の船が欠航した場合の予備日。予定を詰め込まず、翌日の空港送迎を確定。 |
+| 6日目 | NASから出国。 |
 
-・自然重視：ナッソー → アンドロス島 → ディーンズ・ブルーホール → ルカヤン国立公園  
-ブルーホール、洞窟、海洋自然を重視するルートです。
+### 旅費の目安：1,150〜2,105 BSD
 
-・文化重視：ナッソー旧市街 → ジャンカヌー博物館 → 地元マーケット → フリーポート  
-植民地時代の歴史、音楽、食文化、島の暮らしを感じられます。
+大人1人・個室5泊。国際航空券、保険、高級リゾートの施設利用は別。宿は税・諸費用を含む総額で比較し、エグズーマの日帰り船を1回含めた予算です。
 
-・リゾート重視：パラダイス島 → エグズーマ → ハーバー島 → アバコ諸島  
-高級リゾート、白砂ビーチ、セーリング、島時間を楽しむルートです。
+| 費目 | 目安 |
+|---|---:|
+| 宿（5泊） | 650〜1,100 BSD |
+| 食事・飲み物 | 150〜285 BSD |
+| 空港送迎・島内交通 | 80〜155 BSD |
+| 船・入場料 | 220〜450 BSD |
+| 予備費 | 50〜115 BSD |
+| 合計 | 1,150〜2,105 BSD |
+
+[海賊博物館](https://www.piratesofnassau.com/admission/)の大人入場は14ドル（2026年12月18日確認）。船代はツアーごとの見積もりで、博物館の料金に含まれません。
 
 ## 歴史
 
@@ -172,3 +199,12 @@ The Bahamas is an island country in the Atlantic Ocean, located southeast of Flo
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ナッソー：[写真・JERRYE & ROY KLOTZ MD](https://commons.wikimedia.org/wiki/File:Fort_Fincastle%2C_Nassau%2C_Bahamas.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- パラダイス島：[写真・Der-wuppertaler](https://commons.wikimedia.org/wiki/File:BHA_Nassau%2C_Paradise_Island%2C_Cabbage_Beach_001.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- エグズーマ諸島：[写真・James St. John](https://commons.wikimedia.org/wiki/File:Highborne_Cay_%28Exuma_Islands%2C_Bahamas%29_1.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ハーバー島：[写真・Mike's Birds](https://commons.wikimedia.org/wiki/File:Pink_Sands_Beach%2C_Harbour_Island_%284236832563%29.jpg)（[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)）。

@@ -24,24 +24,40 @@ travel:
     - label: "言語"
       text: "英語。"
     - label: "治安"
-      text: "貴重品の管理を徹底し、人の少ない場所での夜間移動に注意。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "繁華街では盗難等に注意。夜間は人通りの少ない場所を避け、宿の送迎を利用。"
+      source: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_287.html"
     - label: "アクセス"
       text: "2026年7月6日時点の情報：直行便は一般的ではなく、アメリカ、カナダ、イギリスなどを経由してブリッジタウンへ向かうのが基本です。最新の運航状況は航空会社で確認してください。"
   difficulty: 3
 sights:
   - name: "ブリッジタウン旧市街"
-    description: "植民地時代の建築、港、歴史地区。"
+    description: "議会の石造りの塔と港を結ぶ街路に、英国植民地時代の町の輪郭が残ります。南にあるギャリソン地区と一緒に世界遺産です。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Barbados_-_Bridgetown_Parliament_-_panoramio.jpg/960px-Barbados_-_Bridgetown_Parliament_-_panoramio.jpg"
+      alt: "ブリッジタウンの石造りの議会議事堂"
+      source: "https://commons.wikimedia.org/wiki/File:Barbados_-_Bridgetown_Parliament_-_panoramio.jpg"
+  - name: "カーライル湾"
+    description: "首都のすぐ南。街歩きのあとに立ち寄れる湾で、沿岸の船や町並みまで一つの眺めに入ります。海に入る日は、波だけでなく船の航路も確認を。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Carlisle_Bay_-_Barbados.jpg/960px-Carlisle_Bay_-_Barbados.jpg"
+      alt: "明るい砂浜が延びるカーライル湾"
+      source: "https://commons.wikimedia.org/wiki/File:Carlisle_Bay_-_Barbados.jpg"
+  - name: "バスシーバ"
+    description: "東岸の岩場は西岸の浜とまったく違う景色。大西洋の波に削られたキノコ岩が目印です。泳ぐ場所ではなく、波と海岸の形を見る場所として。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Bathsheba%2C_Barbados_24.jpg/960px-Bathsheba%2C_Barbados_24.jpg"
+      alt: "大西洋岸バスシーバのキノコ岩"
+      source: "https://commons.wikimedia.org/wiki/File:Bathsheba%2C_Barbados_24.jpg"
+  - name: "ハリソンズ・ケーブ"
+    description: "島の内陸で地下水が石灰岩を削った洞窟。照明に浮かぶ鍾乳石を見るトラムツアーなら、暑い昼に海辺とは違う地形を知れます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Harrisons_Cave_%286975342587%29.jpg/960px-Harrisons_Cave_%286975342587%29.jpg"
+      alt: "照明で浮かぶハリソンズ・ケーブの鍾乳石"
+      source: "https://commons.wikimedia.org/wiki/File:Harrisons_Cave_%286975342587%29.jpg"
   - name: "ギャリソン地区"
     description: "英国植民地時代の軍事施設が残る世界遺産エリア。"
-  - name: "カーライル湾"
-    description: "透明な海、白砂ビーチ、シュノーケリング、沈船スポットで人気。"
   - name: "クレーン・ビーチ"
     description: "美しいピンクがかった砂浜で知られるビーチ。"
-  - name: "バスシーバ"
-    description: "東海岸の荒々しい岩場とサーフィンで有名。"
-  - name: "ハリソンズ・ケーブ"
-    description: "鍾乳洞と地下水景観を楽しめる人気観光地。"
   - name: "セント・ニコラス・アビー"
     description: "歴史的プランテーション邸宅とラム蒸留所。"
   - name: "オイスティンズ"
@@ -54,13 +70,13 @@ sights:
 
 # バルバドス｜Barbados
 
+バルバドスでは、同じ島でも海の表情が変わります。ブリッジタウンの港を離れて東岸まで行くと、青い海は穏やかな湾から大西洋の荒い波に変わり、岸にはキノコ形の岩。内陸の鍾乳洞まで歩を進めると、バルバドスがビーチだけの島ではないことが分かります。
+
 ## 文化・食事
 
-・食文化：フライングフィッシュ、クークー、マカロニパイ、フィッシュケーキ、ペッパーポット、ラム酒など。  
-・宗教・価値観：キリスト教文化が強く、英国植民地時代の影響とカリブ文化が混ざっています。  
-・スポーツ：クリケットが非常に重要です。サッカー、陸上、ウォータースポーツも人気です。  
-・音楽・伝統：カリプソ、ソカ、スパウジ、クロップ・オーバー祭が有名です。  
-・ラム文化：世界最古級のラム蒸留の歴史を持つ国の一つとして知られます。
+国を代表する料理のクークー＆フライングフィッシュは、トウモロコシ粉とオクラを練った付け合わせにトビウオを添えたもの。カッターと呼ばれるパンのサンドイッチなら、街歩きの日の軽い昼食に向きます。南岸のオイスティンズでは、魚料理を海辺の食堂で味わえます。
+
+砂糖とラムをめぐる歴史は、英国風の街並みだけでは見えない部分です。[世界遺産の港とギャリソン](https://whc.unesco.org/en/list/1376/)を併せて見ると、交易と防衛が町の形をつくったことが分かります。
 
 ## 観光地
 
@@ -101,13 +117,11 @@ UNESCOは、ブリッジタウンとギャリソン地区を、17〜19世紀の�
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 12月〜4月。乾季でビーチ、街歩き、島内観光がしやすいです。
+[バルバドス観光局の気候案内](https://www.visitbarbados.org/plan-your-trip/weather)を目安に、初回は冬〜春の比較的乾いた時期が候補。砂浜でのんびりしたい日と、大西洋を眺める日を分けると動きやすいです。
 
-・西海岸：カリブ海側で波が穏やか。高級リゾートや美しいビーチが多いです。  
-・南海岸：ブリッジタウン、セント・ローレンス・ギャップ周辺。観光、ナイトライフ、ビーチのバランスが良い地域です。  
-・東海岸：大西洋側で波が荒く、バスシーバなど自然景観が力強いです。遊泳より景色向きです。  
-・内陸部：サトウキビ畑、丘陵、洞窟、植物園などがあります。  
-・雨季：6月〜11月ごろは雨や熱帯低気圧、ハリケーンに注意が必要です。
+- 南〜西岸：海で過ごす日は、当日の監視員・旗と波を優先。湾でも水の状態は変わります。
+- 東岸：バスシーバは景観向け。晴天でもうねりが強いことがあり、遊泳を前提にしません。
+- 内陸：雨の日は鍾乳洞が候補ですが、休園や道路状況を確認。6月〜11月は[大西洋のハリケーンシーズン](https://www.nhc.noaa.gov/climo/)です。
 
 ## 特徴
 
@@ -122,21 +136,33 @@ UNESCOは、ブリッジタウンとギャリソン地区を、17〜19世紀の�
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+[日本外務省の安全対策](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_287.html)を2026年12月18日確認。夜間や荷物を持った移動は宿で車を手配し、市街・南岸の移動には日中のバスを利用する想定です。
 
-### 旅行モデルルート
+### モデルプラン：南岸の宿を拠点に6日5泊
 
-・初回向け：ブリッジタウン → ギャリソン地区 → カーライル湾 → オイスティンズ → 西海岸ビーチ  
-街、世界遺産、海、食文化をバランスよく楽しめます。
+| 日 | 過ごし方 |
+|---|---|
+| 1日目 | BGIに到着し、南岸の宿へ。日没前なら周辺で食事。 |
+| 2日目 | ブリッジタウンの議会周辺とギャリソン地区。屋内と屋外を交互に。 |
+| 3日目 | カーライル湾。風や波が強い日は街歩きと入れ替える。 |
+| 4日目 | 内陸のハリソンズ・ケーブと東岸バスシーバ。乗継が多ければこの日だけ専用車。 |
+| 5日目 | 南岸の散歩とオイスティンズの魚料理。海や洞窟に回せる予備日。 |
+| 6日目 | 手配済みの車で空港へ。 |
 
-・自然重視：ハリソンズ・ケーブ → アンドロメダ植物園 → バスシーバ → 東海岸ドライブ  
-洞窟、植物、荒々しい大西洋側の景色を楽しむルートです。
+### 旅費の目安：1,490〜2,690 BBD
 
-・文化重視：ブリッジタウン旧市街 → ギャリソン地区 → セント・ニコラス・アビー → ラム蒸留所 → オイスティンズ  
-植民地史、ラム、食文化、地域の夜の雰囲気を感じられます。
+大人1人・個室5泊、航空券・保険を除く概算。南岸に滞在し、空港往復と内陸横断に車を使う試算です。食事付きリゾートや繁忙期の宿は別見積もり。
 
-・リゾート重視：西海岸 → クレーン・ビーチ → 南海岸 → カーライル湾  
-ビーチ、ホテルステイ、シュノーケリング、夕日を中心にしたルートです。
+| 費目 | 目安 |
+|---|---:|
+| 宿（5泊） | 900〜1,500 BBD |
+| 食事・飲み物 | 230〜410 BBD |
+| 空港往復・バス・専用車 | 170〜360 BBD |
+| 入場・体験 | 140〜300 BBD |
+| 予備費 | 50〜120 BBD |
+| 合計 | 1,490〜2,690 BBD |
+
+[交通局](https://www.transportboard.com/about-us/fare-policy/)の路線バスは片道3.50 BBDで、つり銭は出ません。[洞窟の運営会社](https://stage.chukka.com/barbados/harrisons-cave-eco-adventure-park/295652)のトラムは69 USDから（いずれも2026年12月18日確認）。送迎込みのプランかは予約時に確認します。
 
 ## 歴史
 
@@ -179,3 +205,12 @@ Barbados is a small island country in the eastern Caribbean, with Bridgetown as 
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ブリッジタウン旧市街：[写真・David Broad](https://commons.wikimedia.org/wiki/File:Barbados_-_Bridgetown_Parliament_-_panoramio.jpg)（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）。
+- カーライル湾：[写真・P. Hughes](https://commons.wikimedia.org/wiki/File:Carlisle_Bay_-_Barbados.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- バスシーバ：[写真・Postdlf](https://commons.wikimedia.org/wiki/File:Bathsheba%2C_Barbados_24.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- ハリソンズ・ケーブ：[写真・Berit](https://commons.wikimedia.org/wiki/File:Harrisons_Cave_%286975342587%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。

@@ -24,39 +24,55 @@ travel:
     - label: "言語"
       text: "ハイチ・クレオール語、フランス語。"
     - label: "治安"
-      text: "日本の外務省は全土にレベル4の退避勧告を出し、渡航中止を求めています（2026年12月15日確認）。"
+      text: "日本の外務省は全土にレベル4の退避勧告を出し、渡航中止を求めています（2026年12月18日確認）。"
       source: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_255.html"
   difficulty: 5
 sights:
   - name: "シタデル・ラフェリエール"
-    description: "独立後に建てられた巨大要塞。ハイチを象徴する歴史遺産。"
+    description: "尾根から谷を見下ろす石造要塞。独立したばかりの国が再侵攻に備えた場所で、山そのものが城壁の高さを増して見せます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Citadelle_Laferri%C3%A8re_from_above.jpg/960px-Citadelle_Laferri%C3%A8re_from_above.jpg"
+      alt: "斜面の上からハイチ北部の山並みを望むシタデルの城壁"
+      source: "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_from_above.jpg"
   - name: "サン＝スーシ宮殿"
-    description: "アンリ1世時代の宮殿跡。"
+    description: "北部ミロのアンリ1世の宮殿跡。山の上のシタデルが防衛のためなら、列柱や階段の残る宮殿は、新しい国家の政治と宮廷を伝えます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sans-Souci_Palace_front.jpg/960px-Sans-Souci_Palace_front.jpg"
+      alt: "ミロに残るサン＝スーシ宮殿の正面"
+      source: "https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace_front.jpg"
+  - name: "ジャクメル"
+    description: "南岸の湾に沿って家々が並ぶ港町。カーニバルの張り子の仮面や工芸もよく知られ、ユネスコの創造都市ネットワークに加わっています。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/JacmelView.jpg/960px-JacmelView.jpg"
+      alt: "斜面に広がるジャクメルの街並みと湾"
+      source: "https://commons.wikimedia.org/wiki/File:JacmelView.jpg"
+  - name: "バッサン・ブルー"
+    description: "ジャクメル近郊の渓谷。岩の間を流れた水が青緑の淵にたまり、南岸の港町と内陸の山が近いことを感じさせます。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bassin_Bleu%2C_Haiti.jpg/960px-Bassin_Bleu%2C_Haiti.jpg"
+      alt: "岩に囲まれたバッサン・ブルーの青緑の淵"
+      source: "https://commons.wikimedia.org/wiki/File:Bassin_Bleu%2C_Haiti.jpg"
   - name: "ラミエ"
     description: "シタデル周辺の歴史的建造物群。"
   - name: "カパイシャン"
-    description: "北部の歴史都市。シタデル観光の拠点。"
-  - name: "ジャクメル"
-    description: "芸術、カーニバル、植民地風建築で知られる南部の町。"
+    description: "北部の港町。植民地時代から続く街並みが、独立後のミロの建造物と対照的です。"
   - name: "ラバディ"
     description: "北部のビーチリゾート地。"
   - name: "イル・ア・ヴァッシュ"
     description: "南部沖の島。ビーチで知られます。"
-  - name: "バッサン・ブルー"
-    description: "ジャクメル近郊の滝と天然プール。"
   - name: "ポルトープランス"
     description: "博物館、市場、芸術文化の中心ですが、現在は治安上かなり慎重な判断が必要です。"
 ---
 
 # ハイチ｜Haiti
 
+イスパニョーラ島の西側にあるハイチ。北の山に築いた要塞、南の湾に広がる港町、元日に囲むカボチャのスープには、どれもハイチ自身が築いてきた歴史があります。現在は全土に退避勧告が出ているため、この記事は写真と資料を通して国を知るためのものです。
+
 ## 文化・食事
 
-・食文化：グリオ、ディリ・アク・プワ、スープ・ジュム、タッソ、バナン・ペゼ、ピクリーズ、魚料理、ラム酒など。  
-・宗教・価値観：カトリック、プロテスタント、ブードゥーが混ざる独自の宗教文化があります。  
-・スポーツ：サッカーが人気です。  
-・音楽・伝統：コンパ、ララ、ミジック・ラシン、カーニバル、太鼓、ダンスが重要です。  
-・芸術：ハイチ絵画、鉄細工、木彫り、色彩豊かな民芸が有名です。
+元日の食卓を象徴するのがカボチャを煮込む[スープ・ジュム](https://ich.unesco.org/en/RL/soup-joumou-01853)。元日は1804年にフランスからの独立を宣言した日でもあります。カボチャに野菜、肉、香辛料などを加えてつくる一皿は、独立と自由を家族や地域で分かち合う習慣としてユネスコの無形文化遺産になりました。
+
+グリオは、下味を付けた豚肉を揚げた料理。辛味と酸味のある野菜の漬物ピクリーズを添えると、肉のコクに歯触りとさっぱりした味が加わります。フランス語とハイチ・クレオール語はともに公用語。南の[ジャクメル](https://www.unesco.org/fr/creative-cities/jacmel)では、カーニバルに登場する張り子の仮面にも町の工芸文化が表れています。
 
 ## 観光地
 
@@ -95,15 +111,13 @@ UNESCOは、これらを19世紀初頭、ハイチ独立直後に建設された
 ・観光都市：カパイシャン、ミロ、ジャクメル。  
 ・リゾート地：ラバディ、イル・ア・ヴァッシュなど。ただし現在は渡航可否の確認が重要です。
 
-## 気候・ベストシーズン
+## 気候・季節
 
-**季節の目安：** 本来は11月〜3月ごろの乾季。ただし現在は治安・医療・交通事情から、観光目的の渡航はかなり慎重に考えるべきです。
+海沿いは熱帯性で、山地は標高に応じて涼しくなります。雨期の現れ方は山の向きや地域で異なるため、ハイチ全体を一つの乾季・雨季に分けると、北部と南部の違いが見えにくくなります。
 
-・ポルトープランス周辺：暑く乾燥気味の日もある熱帯気候。都市機能の混乱に注意。  
-・北部：カパイシャン、シタデル周辺は歴史観光の中心ですが、治安確認が必須です。  
-・南部：ジャクメル、レカイ周辺は海岸・芸術文化で知られますが、道路や治安に注意が必要です。  
-・山岳地帯：標高が高い場所は比較的涼しく、農業地帯もあります。  
-・雨季・ハリケーン：5月〜10月ごろは大雨、洪水、土砂災害、ハリケーンの影響に注意が必要です。
+- 北部のミロ周辺：海岸の低地から山地が立ち上がり、尾根の要塞と山麓の宮殿では写真に写る植生や背景も違います。
+- 南岸のジャクメル周辺：湾沿いの港町のすぐ内陸側に山と渓谷。大雨の後は河川の急な増水や土砂災害の影響を受ける地形です。
+- 6月〜11月は[大西洋ハリケーンシーズン](https://www.nhc.noaa.gov/climo/)。これは気候を読む目安で、渡航できる時期を示すものではありません。
 
 ## 特徴
 
@@ -118,7 +132,11 @@ UNESCOは、これらを19世紀初頭、ハイチ独立直後に建設された
 
 ## 旅行情報
 
-現在は旅行モデルルートを掲載せず、外務省の案内を優先します。
+**全土がレベル4（退避勧告）。渡航は止めてください。** [日本外務省の危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_255.html)を2026年12月18日に確認。武装集団による犯罪や、道路・交通の寸断などの危険があり、首都だけでなく全土が対象です。すでに滞在中の場合は外務省の最新情報を確認してください。
+
+### モデルプラン・旅費は掲載見送り
+
+観光目的のモデルルート、抜け道、旅行予算は掲載しません。ここで紹介した建造物や景観は、[ユネスコの世界遺産資料](https://whc.unesco.org/en/list/180)や実景写真で、独立後の歴史や地域の違いをたどるためのものです。
 
 ## 歴史
 
@@ -163,3 +181,12 @@ Haiti is a Caribbean country located on the western side of the island of Hispan
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省のハイチ危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_255.html)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- シタデル・ラフェリエール：[写真・Rémi Kaupp](https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_from_above.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- サン＝スーシ宮殿：[写真・Rémi Kaupp](https://commons.wikimedia.org/wiki/File:Sans-Souci_Palace_front.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- ジャクメル：[写真・Doron](https://commons.wikimedia.org/wiki/File:JacmelView.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- バッサン・ブルー：[写真・HOPE Art](https://commons.wikimedia.org/wiki/File:Bassin_Bleu%2C_Haiti.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。

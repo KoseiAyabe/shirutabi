@@ -24,23 +24,39 @@ travel:
     - label: "言語"
       text: "英語。"
     - label: "治安"
-      text: "スリ・置き引きに注意。夜間の移動や離島の交通に余裕を持つ。 出発前に外務省の最新情報を確認してください。"
-      source: "https://www.anzen.mofa.go.jp/"
+      text: "街中や人気のない海岸では持ち物と移動時間に注意。離島へは往復の船を先に確認。"
+      source: "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_293.html"
     - label: "アクセス"
       text: "2026年7月9日時点の情報：直行便は一般的ではなく、アメリカ、カナダ、イギリス、バルバドスなどを経由して向かうのが基本です。最新の運航状況は航空会社で確認してください。"
 sights:
   - name: "キングスタウン"
-    description: "首都。市場、教会、港、植物園が見どころ。"
-  - name: "ラ・スフリエール火山"
-    description: "主島北部の火山。登山で有名。"
+    description: "首都の市場と港を歩くと、物資が島々へ出ていく玄関口の日常が見える。店が閉まる時間が早いので、街歩きは午前中から。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Kingstown%2C_Saint_Vincent_%2847304168351%29.jpg/960px-Kingstown%2C_Saint_Vincent_%2847304168351%29.jpg"
+      alt: "海上から見たキングスタウンの港と斜面の家並み"
+      source: "https://commons.wikimedia.org/wiki/File:Kingstown%2C_Saint_Vincent_%2847304168351%29.jpg"
   - name: "ベキア島"
-    description: "港町ポートエリザベス、美しいビーチ、落ち着いた島時間が魅力。"
+    description: "ポート・エリザベスの港からアドミラルティ湾沿いを歩く。帆船の並ぶ湾と小さな商店街が近く、島に泊まる楽しさを感じやすい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Admiralty_Bay_on_Bequia%2C_Saint_Vincent_and_the_Grenadines_%2849793026732%29.jpg/960px-Admiralty_Bay_on_Bequia%2C_Saint_Vincent_and_the_Grenadines_%2849793026732%29.jpg"
+      alt: "アドミラルティ湾の帆船とベキア島の緑の斜面"
+      source: "https://commons.wikimedia.org/wiki/File:Admiralty_Bay_on_Bequia%2C_Saint_Vincent_and_the_Grenadines_%2849793026732%29.jpg"
+  - name: "ラ・スフリエール火山"
+    description: "セントビンセント島北部の活火山。写真は2021年噴火前の景観。登山を前提にせず、火山情報と現地の案内を確認してから訪れる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/La_Soufriere_%2846428778325%29.jpg/960px-La_Soufriere_%2846428778325%29.jpg"
+      alt: "2021年噴火前のラ・スフリエール火山の景観"
+      source: "https://commons.wikimedia.org/wiki/File:La_Soufriere_%2846428778325%29.jpg"
+  - name: "トバゴ・ケイズ"
+    description: "サンゴ礁が囲む小島群。南部の島からボートで巡るのが旅の主目的なら日程を別に確保したい。トリニダード・トバゴのトバゴ島とは別の場所。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/TobagoCaysAerial.jpg/960px-TobagoCaysAerial.jpg"
+      alt: "サンゴ礁と浅瀬が広がるトバゴ・ケイズの空撮"
+      source: "https://commons.wikimedia.org/wiki/File:TobagoCaysAerial.jpg"
   - name: "ムスティーク島"
     description: "高級リゾート島として有名。"
   - name: "カヌアン島"
     description: "高級ホテル、ゴルフ、透明度の高い海で知られます。"
-  - name: "トバゴ・ケイズ"
-    description: "サンゴ礁、ウミガメ、セーリング、シュノーケリングの楽園。"
   - name: "ユニオン島"
     description: "グレナディーン南部の拠点。"
   - name: "ダークビュー滝"
@@ -51,13 +67,13 @@ sights:
 
 # セントビンセント及びグレナディーン諸島｜Saint Vincent and the Grenadines
 
+首都キングスタウンの市場から船に乗ると、賑やかな本島から、ヨットの浮かぶベキア島の湾へ景色が変わります。北の火山と南のサンゴ礁は同じ国でも旅の性格が違います。初めてなら島をはしごするより、本島とベキアに絞ると、港の暮らしと海の両方を楽しめます。
+
 ## 文化・食事
 
-・食文化：ロースト・ブレッドフルーツ、フライドジャックフィッシュ、カラルー、ロティ、魚料理、ココナッツ、ラム酒など。  
-・宗教・価値観：キリスト教文化が中心で、家族や地域コミュニティを大切にする傾向があります。  
-・スポーツ：クリケット、サッカー、陸上競技が人気です。  
-・音楽・伝統：カリプソ、ソカ、スティールパン、ヴィンシー・マスというカーニバルが有名です。  
-・島文化：主島セントビンセントはローカルな雰囲気、グレナディーン諸島はセーリング・リゾート文化が強いです。
+本島の市場ではバナナなどの青果や、その日の水揚げが島の暮らしを支えています。パンノキを焼いて魚と合わせる料理は、この土地を知る入り口にもなります。
+
+グレナディーン諸島では船は景色の一部であると同時に生活の足です。ベキアの港では品物を運ぶ船と帆船が同じ湾を使い、ビーチだけでは見えない島の距離感を実感できます。
 
 ## 観光地
 
@@ -102,13 +118,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 12月〜5月ごろ。乾季で島巡り、ビーチ、セーリングに向いています。
-
-・セントビンセント島：熱帯性で高温多湿。山が多く、内陸部は雨が多めです。  
-・キングスタウン周辺：港町で暑く、日差しが強いです。  
-・北部：ラ・スフリエール火山があり、登山や自然観光向きですが天候変化に注意。  
-・グレナディーン諸島：ベキア、ムスティーク、カヌアン、ユニオン島など。海が美しく、乾季はセーリングやビーチ滞在に最適です。  
-・雨季：6月〜11月ごろ。ハリケーン、大雨、土砂災害、海況悪化に注意が必要です。
+- **12〜4月ごろ**：比較的雨が少なく、本島の街歩きと離島を組み合わせやすい。年末年始は宿を早めに。
+- **5〜11月ごろ**：雨が増え、6〜11月は大西洋のハリケーンシーズン。雨の有無だけでなく波と運航情報を確認し、帰国便と離島の船を同日に詰めない。
+- 火山は現地当局や[西インド諸島大学地震研究センター](https://uwiseismic.com/)の情報を優先。
 
 ## 特徴
 
@@ -123,21 +135,29 @@ sights:
 
 ## 旅行情報
 
-便や入国条件、地域別の安全情報は変動します。訪問前に公式情報を確認してください。
+外務省の[安全対策基礎データ](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_293.html)を2026年12月18日に確認。貴重品を目立たせず、人の少ない場所や夜間の徒歩移動を避ける。アーガイル国際空港（SVD）は本島側。船は時刻変更を見込んで手配する。
 
-### 旅行モデルルート
+### モデルプラン：本島とベキア島を巡る7日間・6泊
 
-・初回向け：キングスタウン → ベキア島 → トバゴ・ケイズ → ユニオン島  
-首都、港町、島巡り、カリブ海の絶景をバランスよく楽しめます。
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | セントビンセント島 | 到着後は近場で休み、翌朝にキングスタウンの市場と港を歩く。 |
+| 3〜5日目 | ベキア島 | 船で島へ。ポート・エリザベスと湾沿いを歩き、海辺の日と予備日を1日ずつ取る。 |
+| 6〜7日目 | セントビンセント島 | 出発前日に本島へ戻り、最終日は空港移動を優先。 |
 
-・自然重視：キングスタウン → ラ・スフリエール火山 → ダークビュー滝 → トバゴ・ケイズ  
-火山、滝、海洋自然を楽しむルートです。
+### 旅費の目安：2,690〜4,760 XCD
 
-・文化重視：キングスタウン → 植物園 → 市場 → ウォリラボ湾 → ベキア島  
-ローカルな暮らし、歴史、映画ロケ地、島文化を感じられます。
+大人1人、個室6泊・食事7日分・本島とベキアの移動込みの計画用概算。国際線・保険・トバゴ・ケイズへの船は含まない。
 
-・リゾート重視：ベキア島 → ムスティーク島 → カヌアン島 → トバゴ・ケイズ  
-高級リゾート、ヨット、透明な海、静かな島時間を中心にしたルートです。
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（6泊） | 1,560〜2,700 XCD |
+| 食費（7日） | 490〜875 XCD |
+| フェリー・空港送迎・島内移動 | 420〜740 XCD |
+| 観光・予備費 | 220〜445 XCD |
+| 合計 | 2,690〜4,760 XCD |
+
+[Bequia Express公式運賃](https://bequiaexpress.com/fares/)では、キングスタウン〜ベキアの大人運賃は片道25 XCD、往復40 XCD。荷物や当日の便、休日時刻は別途確認する。
 
 ## 歴史
 
@@ -182,3 +202,12 @@ Saint Vincent and the Grenadines is a small island country in the eastern Caribb
 - 人口：[UN World Population Prospects 2024](https://population.un.org/wpp/)。2025年7月1日中位推計。
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。渡航前に最新の運航状況・入国条件・安全情報を確認してください。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- キングスタウン：[写真・David Stanley](https://commons.wikimedia.org/wiki/File:Kingstown%2C_Saint_Vincent_%2847304168351%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ベキア島：[写真・David Stanley](https://commons.wikimedia.org/wiki/File:Admiralty_Bay_on_Bequia%2C_Saint_Vincent_and_the_Grenadines_%2849793026732%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ラ・スフリエール火山：[写真・David Stanley](https://commons.wikimedia.org/wiki/File:La_Soufriere_%2846428778325%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- トバゴ・ケイズ：[写真・Iain Grant](https://commons.wikimedia.org/wiki/File:TobagoCaysAerial.jpg)（[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)）。

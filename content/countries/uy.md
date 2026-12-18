@@ -30,58 +30,44 @@ travel:
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
   - name: "モンテビデオ旧市街"
-    description: "港のそばに市場、広場、植民地時代の街並みが残ります。"
+    description: "独立広場から港側へ歩くと旧市街。古い建物と今も使われる通りが続き、昼食を兼ねた散策がしやすい。日中に歩き、夜の帰りの車は先に手配する。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Montevideo_plaza_independencia.jpg/960px-Montevideo_plaza_independencia.jpg"
+      alt: "モンテビデオの独立広場と周辺の建物"
+      source: "https://commons.wikimedia.org/wiki/File:Montevideo_plaza_independencia.jpg"
+  - name: "コロニア・デル・サクラメント"
+    description: "石畳の「ため息通り」は短いが、軒の低い家と川へ下る地形がよく分かる。日帰りの船客が減る夕方の落ち着きも、泊まる理由になる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Colonia-CalleDeLosSuspiros.jpg/960px-Colonia-CalleDeLosSuspiros.jpg"
+      alt: "コロニア・デル・サクラメントのため息通りと石畳"
+      source: "https://commons.wikimedia.org/wiki/File:Colonia-CalleDeLosSuspiros.jpg"
+  - name: "プンタ・デル・エステ"
+    description: "半島の両側で波の性格が異なる。プラヤ・マンサ側は海沿いの散歩が気軽で、反対側のプラヤ・ブラバと比べるのも面白い。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Playa_Mansa%2C_Punta_del_Este.JPG/960px-Playa_Mansa%2C_Punta_del_Este.JPG"
+      alt: "夕暮れのプンタ・デル・エステ、プラヤ・マンサ"
+      source: "https://commons.wikimedia.org/wiki/File:Playa_Mansa%2C_Punta_del_Este.JPG"
+  - name: "カボ・ポロニオ"
+    description: "砂丘を越えると現れる灯台と家並みは、都市型の海辺と対照的。一般車で村まで入る想定にせず、入口の乗り換えと帰りの時間を確認する。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Cabo_Polonio_y_faro._Uruguay.jpg/960px-Cabo_Polonio_y_faro._Uruguay.jpg"
+      alt: "カボ・ポロニオの灯台と海辺の家並み"
+      source: "https://commons.wikimedia.org/wiki/File:Cabo_Polonio_y_faro._Uruguay.jpg"
   - name: "ランブラ・デ・モンテビデオ"
     description: "ラ・プラタ川の河口を見ながら歩ける長い遊歩道。"
-  - name: "プンタ・デル・エステ"
-    description: "大西洋岸のリゾート。砂浜から突き出す手の彫刻が目印です。"
-  - name: "コロニア・デル・サクラメント"
-    description: "石畳と古い建物が残る川沿いの世界文化遺産。"
-  - name: "カボ・ポロニオ"
-    description: "砂丘と大西洋に囲まれた小さな海岸集落。岩場では海獣も見られます。"
 ---
 
 # ウルグアイ｜Uruguay
 
-ブラジルとアルゼンチンの間に広がる、草原と海岸の国。モンテビデオの海沿いを歩くと、マテ茶とサッカーが身近な暮らしが見えてきます。
+モンテビデオでは海のように広いラプラタ川を眺めながら海岸通りを歩き、西へ向かうとコロニアの石畳に出会います。東側の大西洋岸には、ビルの並ぶプンタ・デル・エステと、砂丘で隔てられたカボ・ポロニオ。海岸の国と一言でくくれない違いが、短い旅でも分かります。
 
 ## 文化・食事
 
-ウルグアイ文化はアルゼンチンと非常によく似ています。
+海岸通りのランブラでは、マテ茶の器と湯を入れた水筒を手に散歩する人を見かけます。気候がよければ、名所を回る時間と同じくらい、夕方の散歩そのものを旅程に入れるのがおすすめです。
 
-特に重要なのが、
-
-**マテ茶、牛肉、タンゴ、サッカー**
-
-です。
-
-### 🧉 マテ茶
-
-ウルグアイ人はマテ茶を非常によく飲みます。街中でも、マテ茶の容器とお湯の入った魔法瓶を持って歩く人が多いです。
-
-### 🥩 アサード
-
-牛肉文化が非常に強く、炭火で肉を焼く**アサード**が定番です。
-
-### 💃 タンゴ
-
-タンゴは「アルゼンチンだけの文化」と思われがちですが、実際には**ブエノスアイレスとモンテビデオを中心とするラ・プラタ地域の文化**として発展しました。
-
-### ⚽ サッカー
-
-人口約340万人とは思えないほどのサッカー強豪国です。
-
-1930年には**史上初のFIFAワールドカップを開催し、その大会で優勝**しました。1950年にもブラジルを破って優勝しています。
-
-なのでウルグアイは、
-
-**「小国なのにサッカーが異常に強い」**
-
-というのも重要な特徴です。
+モンテビデオのカンドンベは、アフリカ系住民の歴史と結びついた太鼓の文化。港のパリージャで焼いた肉を食べることも、カーニバル博物館で街の音楽を知ることも、地図だけでは見えない暮らしへの入口になります。
 
 ## 観光地
-
-旧市街と川沿いの散歩道から、砂丘の向こうの大西洋まで。
 
 ## 世界遺産
 
@@ -141,30 +127,36 @@ sights:
 
 ## 気候・ベストシーズン
 
-温暖な温帯気候で、日本ほど極端な寒暖差はありません。
-
-南半球なので日本とは季節が逆で、**12〜2月が夏**です。ビーチを楽しむなら12〜2月、街歩きなら春・秋にあたる**3〜5月、9〜11月**も快適です。
-
-
-南米では比較的旅行しやすい国ですが、物価は周辺国より高めです。
+- **12〜2月ごろ**：海岸で過ごしやすい南半球の夏。大西洋岸の宿は混みやすく、ビーチ中心なら先に滞在場所を確保する。
+- **3〜4月・10〜11月ごろ**：旧市街と海岸を歩きやすい時期。泳がなくても楽しめ、町の移動と合わせやすい。
+- **6〜8月ごろ**：海風が冷たい。小さな海辺の集落では営業日や[ロチャ県観光局のカボ・ポロニオ案内](https://turismorocha.gub.uy/destinos/cabo-polonio)を先に確認。
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+外務省の[ウルグアイ危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_242.html)を2026年12月18日に確認。モンテビデオ周辺では盗難対策を優先し、人通りの少ない場所でスマホを見せない。モンテビデオのトレス・クルセスは長距離バスの拠点で、コロニアの対岸フェリーとは乗り場が異なる。
 
-初めてなら、
+### モデルプラン：首都・コロニア・大西洋岸の7日間・6泊
 
-**モンテビデオ 3日  
-→ コロニア・デル・サクラメント 1〜2日  
-→ プンタ・デル・エステ 2日**
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | モンテビデオ | 独立広場から旧市街を散策し、夕方は人通りのあるランブラへ。 |
+| 3日目 | コロニア | バスで移動し、川沿いの石畳と日が落ちる前の広場をゆっくり見る。 |
+| 4〜5日目 | プンタ・デル・エステ | 首都での乗り継ぎも想定し、移動日とビーチを歩く日を分ける。 |
+| 6〜7日目 | モンテビデオ | 前日に空港側へ。カボ・ポロニオは東岸に追加の夜を取れる場合に分ける。 |
 
-くらいが王道です。
+### 旅費の目安：23,800〜42,000 UYU
 
-さらに旅行日数があれば、
+大人1人、個室6泊・7日分の食事・長距離バスと一部タクシーの概算。国際線、保険、アルゼンチンとのフェリー、真夏のリゾート料金は別。
 
-**ブエノスアイレス → フェリー → コロニア → モンテビデオ → プンタ・デル・エステ**
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（6泊） | 12,000〜21,000 UYU |
+| 食費（7日） | 6,300〜10,500 UYU |
+| 空港・都市間・市内移動 | 4,000〜7,500 UYU |
+| 観光・予備費 | 1,500〜3,000 UYU |
+| 合計 | 23,800〜42,000 UYU |
 
-とすると、アルゼンチン＋ウルグアイを非常に効率よく回れます。
+[カーニバル博物館の公式案内](https://www.museodelcarnaval.org/visita-el-museo/)で開館と料金を確認できる。文化省の案内では一般200 UYUの掲載例があり、開館日と当日の価格は施設の掲示が優先。
 
 ## 歴史
 
@@ -245,3 +237,12 @@ Uruguay is a small country in southeastern South America, located between Brazil
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：ウルグアイ](https://whc.unesco.org/en/statesparties/uy/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- モンテビデオ旧市街：[写真・Entropy1963](https://commons.wikimedia.org/wiki/File:Montevideo_plaza_independencia.jpg)（[パブリックドメイン](https://commons.wikimedia.org/wiki/File:Montevideo_plaza_independencia.jpg)）。
+- コロニア・デル・サクラメント：[写真・Heretiq](https://commons.wikimedia.org/wiki/File:Colonia-CalleDeLosSuspiros.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- プンタ・デル・エステ：[写真・Rosina Peixoto](https://commons.wikimedia.org/wiki/File:Playa_Mansa%2C_Punta_del_Este.JPG)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- カボ・ポロニオ：[写真・María Zully Bautista](https://commons.wikimedia.org/wiki/File:Cabo_Polonio_y_faro._Uruguay.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。

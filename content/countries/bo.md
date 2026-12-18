@@ -30,13 +30,29 @@ travel:
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
   - name: "ウユニ塩湖"
-    description: "地平線まで続く白い塩の平原。水の張り方によっては空が反射します。"
-  - name: "チチカカ湖"
-    description: "ペルーと分け合うアンデスの高地湖。ボリビア側には太陽の島があります。"
-  - name: "ティワナク遺跡"
-    description: "インカ以前に栄えた文明の石造遺跡。"
+    description: "うっすら水が乗ると空が地面に映り、乾くと真っ白な塩の平原が現れる。鏡張りは水深と風次第なので、写真と同じ条件を前提にしない。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg/960px-SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg"
+      alt: "薄い水に空が映るウユニ塩湖"
+      source: "https://commons.wikimedia.org/wiki/File:SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg"
   - name: "ラパスのロープウェー"
-    description: "斜面に広がる首都圏を空から見渡せる公共交通。"
+    description: "ミ・テレフェリコは観光用の遊覧だけでなく、谷底と高台をつなぐ通勤の足。車窓を見下ろすと街が斜面に沿って広がる様子が伝わる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg/960px-L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg"
+      alt: "ラパスを見渡す赤線ロープウェーと市街地"
+      source: "https://commons.wikimedia.org/wiki/File:L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg"
+  - name: "ティワナク遺跡"
+    description: "太陽の門などインカ以前の石造遺構が残る。先に博物館を見てから屋外に出ると、彫刻や石の配置を見つけやすい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Puerta_del_Sol_en_Tiwanaku_%28Bolivia%29.jpg/960px-Puerta_del_Sol_en_Tiwanaku_%28Bolivia%29.jpg"
+      alt: "ティワナクにある石造の太陽の門"
+      source: "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_en_Tiwanaku_%28Bolivia%29.jpg"
+  - name: "チチカカ湖"
+    description: "ボリビア側の太陽の島では、標高の高い湖の青と段々畑の斜面が並ぶ。船着き場から集落への階段もあるので、初日ではなく高地に慣れてから。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Isla_del_Sol_%28Lake_Titicaca%2C_Bolivia%29_%2836581010700%29.jpg/960px-Isla_del_Sol_%28Lake_Titicaca%2C_Bolivia%29_%2836581010700%29.jpg"
+      alt: "太陽の島から望むチチカカ湖"
+      source: "https://commons.wikimedia.org/wiki/File:Isla_del_Sol_%28Lake_Titicaca%2C_Bolivia%29_%2836581010700%29.jpg"
   - name: "月の谷"
     description: "ラパス近郊にある奇岩地帯。浸食で細い土の塔や尾根ができています。"
   - name: "スクレ歴史地区"
@@ -45,29 +61,15 @@ sights:
 
 # ボリビア｜Bolivia
 
-白いウユニ塩湖と、すり鉢状の谷に広がるラパス。アンデスの高原だけでなく、東部には広い低地もあります。
+ボリビアの高原では、上を見ればロープウェー、足元を見れば空を映す塩湖。ラパスの斜面を移動するだけでも標高と暮らしの関係が実感できます。ただ、ウユニの鏡張りは天候次第で、高地では急いで移動すると体調を崩しやすい国。景色を追いかけすぎず、予定に余白を持たせるのが旅のコツです。
 
 ## 文化・食事
 
-### 食文化
+ラパスの市場では、ジャガイモ、乾燥させたチューニョ、トウモロコシなど、高地の食生活を支えてきた食材に出会えます。汁気のある具を包んだサルテーニャは午前中の軽食として見つけやすく、食べるときは汁がこぼれないように気をつけたい一品です。
 
-- サルテーニャ（具入りパン）
-- シルパンチョ
-- キヌア料理
-- アンデス産ジャガイモ料理
-
-### スポーツ
-
-- サッカー
-- ラマ・アルパカ文化
-
-### 民族文化
-
-36の公用語があり、先住民族の文化が現在も生活に深く根付いています。
+アイマラやケチュアなど、先住民族の言語や文化が今の暮らしに続いています。インカ以前のティワナクと、現代の市場や交通の両方を見ると、アンデスの文化を遺跡だけの話にせず読めます。
 
 ## 観光地
-
-塩湖、石造遺跡、谷に張りつくように広がる都市がアンデス高原の見どころです。
 
 ## 世界遺産
 
@@ -130,17 +132,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-### アンデス高地
-
-年間を通じて冷涼。ラパスは標高約3,650mにあります。
-
-### 東部
-
-熱帯・亜熱帯気候で森林や農地が広がります。
-
-### ウユニ周辺
-
-昼夜の寒暖差が非常に大きく、冬は氷点下になることもあります。
+- **雨季（11〜3月ごろ）**：塩湖に水が広がると反射を見られることがあるが、深い水や風でルートが変わる。乾いた白い平原を期待する旅とは分けて考える。
+- **乾季（5〜10月ごろ）**：白い塩の模様や遠景を楽しみやすい一方、朝晩は冷え込みが強い。高原は日差しが強くても昼夜の温度差が大きい。
+- 塩湖への立ち入りや道路事情は[現地の安全対策案内](https://www.anzen.mofa.go.jp/info/pcsafetymeasure_262.html)と運営者に確認。
 
 ## 特徴
 
@@ -152,17 +146,31 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+[外務省のボリビア危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_262.html)を2026年12月18日に確認。ラパスとエルアルトはレベル1。燃料不足や抗議に伴う封鎖で地上移動が延びることがある。高所への到着直後は激しい運動を避け、頭痛や吐き気が悪化したら旅程より現地の医療相談を優先する。ウユニ塩湖は個人で車を乗り入れず、安全管理を確認したツアーを選ぶ。
 
-### 初回向け
+### モデルプラン：ラパスとウユニの8日間・7泊
 
-ラパス → ウユニ塩湖 → スクレ
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜3日目 | ラパス | 初日は休息。体調が落ち着いてからロープウェーと市場。遺跡は道路と体調に余裕がある場合だけ。 |
+| 4〜6日目 | ウユニ | 国内線の運航を先に確認。塩湖の日帰りと天候の予備日を分ける。 |
+| 7〜8日目 | ラパス | 国際線の前日に戻る。国内便が合わなければ詰め込まず、都市や日数を減らして調整する。 |
 
-### 絶景重視
+### 旅費の目安：3,320〜6,400 BOB
 
-ラパス → チチカカ湖 → ウユニ塩湖
+大人1人、個室7泊・食事8日・国内線往復と乗り合いの塩湖ツアーの概算。国際線、保険、複数日の貸切ツアーは除外。国内便と現地ツアーを先に見積もると差が見えやすい。
 
-### 歴史重視
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 1,050〜1,960 BOB |
+| 食費（8日） | 480〜960 BOB |
+| 国内線・空港・市内移動 | 1,400〜2,650 BOB |
+| 塩湖の日帰り・入場・予備費 | 390〜830 BOB |
+| 合計 | 3,320〜6,400 BOB |
+
+[ティワナク遺跡の公式FAQ](https://tiwanaku.gob.bo/faqs-preguntas-frecuentes/)の外国人入場は100 BOB。送迎・ガイドは別料金なので、行く日に陸路と戻りの便を確認する。
+
+## 歴史重視
 
 スクレ → ポトシ → ティワナク遺跡
 
@@ -236,3 +244,12 @@ Bolivia is a landlocked country in the heart of South America. It is famous for 
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：ボリビア](https://whc.unesco.org/en/statesparties/bo/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ウユニ塩湖：[写真・Josep M. Gracia](https://commons.wikimedia.org/wiki/File:SAL_-_Reflections_in_shallow_water_at_Salar_de_Uyuni%2C_Bolivia%2C_2013.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- ラパスのロープウェー：[写真・EEJCC](https://commons.wikimedia.org/wiki/File:L%C3%ADnea_Roja_de_Mi_Telef%C3%A9rico_en_La_Paz%2C_Bolivia.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- ティワナク遺跡：[写真・jmage](https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_en_Tiwanaku_%28Bolivia%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- チチカカ湖：[写真・Sasha India](https://commons.wikimedia.org/wiki/File:Isla_del_Sol_%28Lake_Titicaca%2C_Bolivia%29_%2836581010700%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。

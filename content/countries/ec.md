@@ -29,14 +29,30 @@ travel:
     - label: "アクセス"
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
-  - name: "ガラパゴス諸島"
-    description: "火山島の海岸でゾウガメやウミイグアナなど独自の生き物に出会えます。"
   - name: "キト歴史地区"
-    description: "アンデスの谷に広がる首都の旧市街。広場や修道院、教会が残ります。"
+    description: "サン・フランシスコ広場に立つと、石畳と白い教会の向こうにアンデスの斜面が迫って見える。標高が高いので、初日は広場から広場へゆっくり歩く。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Plaza_e_Iglesia_San_Francisco.JPG/960px-Plaza_e_Iglesia_San_Francisco.JPG"
+      alt: "石畳のサン・フランシスコ広場と教会の白い正面"
+      source: "https://commons.wikimedia.org/wiki/File:Plaza_e_Iglesia_San_Francisco.JPG"
+  - name: "ガラパゴス諸島"
+    description: "島ごとに景色と生きものが変わる。サンタクルスなら港町に泊まって、高地のゾウガメと海岸を別々の日に訪ねられる。生きものには近づきすぎない。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Gal%C3%A1pagos_giant_tortoise.jpg/960px-Gal%C3%A1pagos_giant_tortoise.jpg"
+      alt: "ガラパゴスの大型の陸ガメ"
+      source: "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_giant_tortoise.jpg"
   - name: "コトパクシ国立公園"
-    description: "高地の草原の向こうに、円錐形の火山コトパクシがそびえます。"
+    description: "高原の先に雪をかぶった円錐形の火山が見える。標高への順応と火山情報の確認が必要で、晴れていても上部への立ち入りが可能とは限らない。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Cotopaxi_Volcano.jpg/960px-Cotopaxi_Volcano.jpg"
+      alt: "アンデスの高原から望む雪をかぶったコトパクシ火山"
+      source: "https://commons.wikimedia.org/wiki/File:Cotopaxi_Volcano.jpg"
   - name: "クエンカ歴史地区"
-    description: "石畳と教会、川沿いの街並みが残るアンデスの都市。"
+    description: "広場の先に新大聖堂の青いドームが見える南部の古都。坂の多いキトとはまた違い、川辺と旧市街を歩いてつなげられる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Cuenca_Cathedral%2C_Ecuador.jpg/960px-Cuenca_Cathedral%2C_Ecuador.jpg"
+      alt: "旧市街の建物の上に見えるクエンカ新大聖堂の青いドーム"
+      source: "https://commons.wikimedia.org/wiki/File:Cuenca_Cathedral%2C_Ecuador.jpg"
   - name: "チンボラソ山"
     description: "赤道付近の高峰。地球の中心から測ると、頂上は世界で最も遠い地点です。"
   - name: "バニョス"
@@ -45,27 +61,15 @@ sights:
 
 # エクアドル｜Ecuador
 
-名前の由来はスペイン語の「赤道」。アンデス高原のキトから太平洋のガラパゴス諸島まで、標高と環境の変化が大きい国です。
+標高の高いキトでゆっくり歩いた翌々日に、海風の吹くガラパゴスへ移ると、エクアドルの小さな国土にどれだけ違う世界があるかが分かります。海だけが主役ではありません。教会の裏手に山が迫る旧市街、高原から立つ火山、波打ち際から歩いて行ける島の森。最初は高地と島を一つずつ選ぶと、旅程も無理なく組めます。
 
 ## 文化・食事
 
-### 食文化
-- セビーチェ
-- ロクロ・デ・パパ（じゃがいもスープ）
-- クイ（テンジクネズミ料理）
-- エンパナーダ
+海岸では魚介のセビーチェやバナナを使う料理が身近で、アンデスではジャガイモやトウモロコシを使った温かい料理を見かけます。高地の食堂で食べるジャガイモのスープ、ロクロ・デ・パパは、冷える夕方の一品にもなります。
 
-### 宗教・価値観
-カトリック文化が強く、家族を大切にする価値観があります。
-
-### スポーツ・音楽
-- サッカー
-- アンデス地方の民族音楽
-- パシージョ
+クエンカなどで出会うトキヤ草の帽子は、「パナマ帽」と呼ばれて広まりましたが、編む技術はエクアドルのもの。旧市街の建築だけでなく、工房や市場も回ると今の手仕事が見えます。
 
 ## 観光地
-
-赤道直下でも、山と島では景色も生き物も大きく違います。
 
 ## 世界遺産
 
@@ -141,17 +145,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-### アンデス高原
-キトは標高約2,850mにあり、一年中春のような気候です。朝晩はかなり冷えます。
-
-### 太平洋沿岸
-高温で湿度が高く、雨季と乾季があります。
-
-### アマゾン地域
-一年中高温多湿で熱帯雨林が広がります。
-
-### ガラパゴス諸島
-海流の影響を受け、赤道直下ながら比較的過ごしやすい気候です。
+- **アンデスのキト周辺**：6〜9月ごろは比較的雨が少ない目安。日差しがあっても朝晩は冷え、天気より標高への慣れを優先したい。
+- **ガラパゴス**：12〜5月ごろは暖かく、にわか雨のある時期。6〜11月ごろは海水が冷たく、風やうねりで船の快適さが変わる。野生動物だけでなく泳ぎや船酔いも考えて選ぶ。
+- **火山周辺**：雲と雨だけでなく規制を確認。コトパクシの高所をキト到着直後に詰め込まない。
 
 ## 特徴
 
@@ -164,19 +160,29 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+[外務省の危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_243.html)を2026年12月18日に確認。キトはレベル1、グアヤキル市はレベル2、北の国境など一部はレベル3。ガラパゴス県は本土の指定と区別される。島行きが経由便でもグアヤキル市内の観光は組まず、夜間に空港から初めての街を徒歩移動しない。
 
-### 初回向け
-キト → コトパクシ → グアヤキル → ガラパゴス諸島
+### モデルプラン：キトとサンタクルス島の8日間・7泊
 
-### 自然重視
-ガラパゴス諸島 → アマゾン → コトパクシ
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | キト | 初日は標高に慣れ、翌日はサン・フランシスコ広場周辺を日中に歩く。 |
+| 3〜6日目 | サンタクルス島 | バルトラ空港（GPS）から移動。高地のゾウガメ、海辺の散策、風や便に対応する予備日を分ける。 |
+| 7〜8日目 | キトまたは空港側 | 本土への国内線を前日に戻し、最終日は国際線の移動にあてる。 |
 
-### 文化重視
-キト → クエンカ → オタバロ市場
+### 旅費の目安：1,070〜1,910 USD
 
-### リゾート重視
-ガラパゴス諸島でアイランドホッピング
+大人1人、個室7泊・食事8日・ガラパゴス往復の国内線と入域関係の費用を含む。日本からの航空券、保険、クルーズや高額な島巡りは別。
+
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 315〜600 USD |
+| 食費（8日） | 160〜320 USD |
+| 国内線・空港と島内の交通 | 315〜610 USD |
+| 入域料・TCT・観光予備費 | 280〜380 USD |
+| 合計 | 1,070〜1,910 USD |
+
+[ガラパゴス国立公園当局](https://galapagos.gob.ec/tributo-de-ingreso/)による外国人の大人の入域料は200 USD。[通行管理カード（TCT）の手順](https://www.gobiernogalapagos.gob.ec/nos-modernizamos-con-la-nueva-tarjeta-de-control-de-transito-tct-digital-para-galapagos/)も別に確認する。島行きは本土での検疫手続きがあるので、空港に余裕を持って着く。
 
 ## 歴史
 
@@ -242,3 +248,12 @@ Ecuador is a country in northwestern South America, named after the Equator that
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：エクアドル](https://whc.unesco.org/en/statesparties/ec/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- キト歴史地区：[写真・DianGabi](https://commons.wikimedia.org/wiki/File:Plaza_e_Iglesia_San_Francisco.JPG)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- ガラパゴス諸島：[写真・Mary Farnkoff](https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_giant_tortoise.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- コトパクシ国立公園：[写真・J. Miers (Jtesla16)](https://commons.wikimedia.org/wiki/File:Cotopaxi_Volcano.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。
+- クエンカ歴史地区：[写真・CivArmy](https://commons.wikimedia.org/wiki/File:Cuenca_Cathedral%2C_Ecuador.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。

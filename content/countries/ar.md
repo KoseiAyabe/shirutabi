@@ -29,44 +29,45 @@ travel:
     - label: "アクセス"
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
-  - name: "イグアス国立公園（アルゼンチン側）"
-    description: "亜熱帯の森を抜ける遊歩道が、国境の巨大な滝群に近づきます。"
+  - name: "ラ・ボカ地区"
+    description: "ブエノスアイレスの港に近いカミニートには、色とりどりに塗られた家が並ぶ。日中に主要な通りを歩き、夜は別の地区で食事やタンゴを楽しみたい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Calle_Caminito%2C_Buenos_Aires.jpg/960px-Calle_Caminito%2C_Buenos_Aires.jpg"
+      alt: "ラ・ボカのカミニートに並ぶ鮮やかな色の建物"
+      source: "https://commons.wikimedia.org/wiki/File:Calle_Caminito%2C_Buenos_Aires.jpg"
   - name: "ロス・グラシアレス国立公園・ペリト・モレノ氷河"
-    description: "パタゴニアの湖に突き出す青白い氷壁を向かいの遊歩道から望めます。"
+    description: "湖にせり出す青白い氷の壁を、対岸の遊歩道から高さを変えて眺められる。船や氷河歩きがなくても半日かけて見る価値がある。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Perito_Moreno_Glacier_%2830600924084%29.jpg/960px-Perito_Moreno_Glacier_%2830600924084%29.jpg"
+      alt: "パタゴニアのペリト・モレノ氷河"
+      source: "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_%2830600924084%29.jpg"
+  - name: "イグアス国立公園（アルゼンチン側）"
+    description: "ブラジル側が滝の全景なら、こちらは林を歩いて崖の近くまで行くのが面白い。足元に水が吸い込まれる「悪魔の喉笛」は開放状況を確認してから。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/IG_-_Devil%27s_Throat_from_the_Argentine_side_of_Iguazu_Falls%2C_2023.jpg/960px-IG_-_Devil%27s_Throat_from_the_Argentine_side_of_Iguazu_Falls%2C_2023.jpg"
+      alt: "アルゼンチン側の遊歩道から見たイグアスの悪魔の喉笛"
+      source: "https://commons.wikimedia.org/wiki/File:IG_-_Devil%27s_Throat_from_the_Argentine_side_of_Iguazu_Falls%2C_2023.jpg"
+  - name: "バルデス半島"
+    description: "パタゴニア北東岸の半島。時期が合えばミナミセミクジラが湾に入り、岸から見えることもある。観察は野生動物なので出会いを保証しない。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Tail_of_a_whale_near_Valdes_Peninsula.jpg/960px-Tail_of_a_whale_near_Valdes_Peninsula.jpg"
+      alt: "バルデス半島沖の水面からのぞくミナミセミクジラの尾"
+      source: "https://commons.wikimedia.org/wiki/File:Tail_of_a_whale_near_Valdes_Peninsula.jpg"
   - name: "アコンカグア"
     description: "チリとの国境に近いアンデスの高峰で、南北アメリカの最高峰。"
-  - name: "ラ・ボカ地区"
-    description: "色鮮やかな家が並ぶ、ブエノスアイレスの旧港地区。"
-  - name: "バルデス半島"
-    description: "パタゴニアの大西洋岸。季節によってミナミセミクジラなどが集まります。"
 ---
 
 # アルゼンチン｜Argentina
 
-タンゴの街ブエノスアイレスから、パタゴニアの氷河まで。南北に長く、草原・アンデス・亜熱帯の滝がひとつの国に収まっています。
+ブエノスアイレスでは夜にタンゴの音が街に響き、南へ飛ぶと、氷が湖に崩れ落ちる音が聞こえます。北のイグアスは亜熱帯、南のパタゴニアは風と氷河の世界。同じ一週間に全部を入れるより、首都と南か北のどちらかを組み合わせる方が、違いを肌で感じられます。
 
 ## 文化・食事
 
-### 食文化
+アサードは肉を焼く料理であると同時に、焼けるまでの時間を家族や友人と過ごす習慣です。マテ茶も器を囲んで飲むことがあり、飲食をきっかけに会話が続く場面が多くあります。
 
-- アサード（炭火焼き）
-- エンパナーダ
-- ドゥルセ・デ・レチェ
-- マテ茶
-
-### 音楽・ダンス
-
-- タンゴ（世界的に有名）
-
-### スポーツ
-
-- サッカー
-- ラグビー
-- ポロ
+タンゴはブエノスアイレスだけでなく、対岸のモンテビデオとも共有するリオ・デ・ラ・プラタの文化です。舞台のショーとは別に、ダンスを楽しむ社交の場「ミロンガ」もあり、雰囲気を知りたいなら見学できる会場を探すと面白いです。
 
 ## 観光地
-
-都会を離れると、北の大瀑布と南の氷河が待っています。
 
 ## 世界遺産
 
@@ -130,14 +131,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-アルゼンチンは南北約3,700kmにわたるため、地域ごとに気候が大きく異なります。
-
-- **北部**：亜熱帯
-- **中部**：温暖
-- **西部**：乾燥地帯・アンデス山脈
-- **南部**：冷涼なパタゴニア気候
-
-南半球なので、日本とは季節が逆になります。
+- **ブエノスアイレス**：春の9〜11月、秋の3〜5月は街歩きを組みやすい。夏は暑さと日差しを見込み、昼休憩を長めに。
+- **パタゴニア**：エル・カラファテと氷河を巡るなら、日が長い南半球の春〜秋を候補に。夏でも風が冷たい日があり、防風着が役立つ。冬は営業時間と便数を先に確かめる。
+- **イグアス**：通年候補だが、高温の時期は朝から歩き、増水時は遊歩道の開放を確認。氷河の季節と合わせる必要はなく、別の旅に分けてもよい。
 
 ## 特徴
 
@@ -151,19 +147,29 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+外務省の[アルゼンチン危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_241.html)を2026年12月18日に確認。首都・周辺とロサリオ市はレベル1。現金やスマホは人混みで出したままにしない。ブエノスアイレスのエセイサ（EZE）とアエロパルケ（AEP）は別空港なので、空港をまたぐ場合は先に地上移動を組む。
 
-### 初回向け
+### モデルプラン：首都とパタゴニアの8日間・7泊
 
-ブエノスアイレス → イグアスの滝 → エル・カラファテ
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜3日目 | ブエノスアイレス | 到着後は中心部へ。ラ・ボカは日中に、タンゴは移動の足を確保して別の夜に。 |
+| 4〜6日目 | エル・カラファテ | 国内線で移動。翌日に氷河の遊歩道を訪れ、強風や運休に備えて予備日を残す。 |
+| 7〜8日目 | ブエノスアイレス | 国際便の前日に首都へ戻り、最終日は空港移動を優先。 |
 
-### 自然重視
+### 旅費の目安：1,035,000〜1,930,000 ARS
 
-パタゴニア → ペリト・モレノ氷河 → アコンカグア周辺
+大人1人、個室7泊・8日分の食事・国内線往復・氷河の遊歩道を想定。国際線、保険、氷河歩き、イグアスとバルデスへの追加移動は別。価格が変わりやすいので実際の宿・国内線を先に取り直す。
 
-### グルメ・文化重視
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 385,000〜700,000 ARS |
+| 食費（8日） | 200,000〜360,000 ARS |
+| 国内線・空港移動・氷河への交通 | 350,000〜690,000 ARS |
+| 入場・予備費 | 100,000〜180,000 ARS |
+| 合計 | 1,035,000〜1,930,000 ARS |
 
-ブエノスアイレス → メンドーサ（ワイナリー） → タンゴ鑑賞
+[国立公園管理局のロス・グラシアレス料金表](https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/tarifas)では一般50,000 ARS。ペリト・モレノ氷河はこの公園の南区画にあり、同名の「ペリト・モレノ国立公園」とは別。エル・カラファテからのバスや送迎は入場料と別払い。
 
 ## 歴史
 
@@ -235,3 +241,12 @@ Argentina is the second-largest country in South America. It is famous for tango
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：アルゼンチン](https://whc.unesco.org/en/statesparties/ar/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- ラ・ボカ地区：[写真・brianmka](https://commons.wikimedia.org/wiki/File:Calle_Caminito%2C_Buenos_Aires.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ロス・グラシアレス国立公園・ペリト・モレノ氷河：[写真・Los Paseos](https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_%2830600924084%29.jpg)（[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)）。
+- イグアス国立公園（アルゼンチン側）：[写真・Josep M. Gracia](https://commons.wikimedia.org/wiki/File:IG_-_Devil%27s_Throat_from_the_Argentine_side_of_Iguazu_Falls%2C_2023.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- バルデス半島：[写真・Edith Schreurs](https://commons.wikimedia.org/wiki/File:Tail_of_a_whale_near_Valdes_Peninsula.jpg)（[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)）。

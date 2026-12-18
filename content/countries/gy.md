@@ -30,11 +30,29 @@ travel:
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
   - name: "カイエトゥール滝"
-    description: "熱帯雨林の台地を流れるポタロ川が、断崖から一気に落ちる大滝。"
-  - name: "イウォクラマ森林保護区"
-    description: "内陸の熱帯雨林。林冠や川辺で野生動物を観察できる地域です。"
+    description: "森の中でポタロ川が断崖から一気に落ちる。空からは谷の深さ、地上からは水音が印象的。飛行ツアーは天気と催行人数に左右される。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kaieteur_Falls_Aerial_02.jpg/960px-Kaieteur_Falls_Aerial_02.jpg"
+      alt: "熱帯雨林に囲まれたカイエトゥール滝の空撮"
+      source: "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Aerial_02.jpg"
   - name: "セント・ジョージ大聖堂"
-    description: "ジョージタウンにある、白い塔が印象的な木造の大聖堂。"
+    description: "ジョージタウンの中心にある白い木造の大聖堂。内陸に向かう前に、市場や周辺の通りと合わせて首都の成り立ちを感じられる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/St_George%27s_Anglican_Cathedral_%2813624918594%29.jpg/960px-St_George%27s_Anglican_Cathedral_%2813624918594%29.jpg"
+      alt: "ジョージタウンに建つ木造のセント・ジョージ大聖堂"
+      source: "https://commons.wikimedia.org/wiki/File:St_George%27s_Anglican_Cathedral_%2813624918594%29.jpg"
+  - name: "イウォクラマ森林保護区"
+    description: "密な森林とエセキボ川が広がる内陸の保護区。ジョージタウンからの日帰りに詰めず、森の近くに滞在する数日を別に取りたい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Iwokrama_Rainforest%2C_Guyana_%2812178909973%29.jpg/960px-Iwokrama_Rainforest%2C_Guyana_%2812178909973%29.jpg"
+      alt: "イウォクラマの木の枝に止まった大きなくちばしの鳥"
+      source: "https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest%2C_Guyana_%2812178909973%29.jpg"
+  - name: "エセキボ川とバーティカ"
+    description: "川沿いの町バーティカ周辺では、川が町と内陸を結ぶ道になっていることが分かる。水上の移動は認可された運航者を選び、波や天候を確認。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Essequibo_River_-_Bartica%2C_Guyana_%2823571825811%29.jpg/960px-Essequibo_River_-_Bartica%2C_Guyana_%2823571825811%29.jpg"
+      alt: "バーティカ付近のエセキボ川"
+      source: "https://commons.wikimedia.org/wiki/File:Essequibo_River_-_Bartica%2C_Guyana_%2823571825811%29.jpg"
   - name: "シェルビーチ"
     description: "貝殻の混じる大西洋岸。ウミガメが産卵に訪れます。"
   - name: "カヌク山地"
@@ -43,30 +61,15 @@ sights:
 
 # ガイアナ｜Guyana
 
-大西洋沿いの首都を離れると、熱帯雨林とサバンナが広がります。英語を公用語とし、カリブ海地域とのつながりも深い国です。
+南米の北にあるガイアナは、公用語が英語で、料理や音楽にはカリブ海とのつながりがあります。ジョージタウンの木造建築の先には、道路より川や小型機の方が頼りになる内陸の森。カイエトゥールの滝は距離だけでなく、首都から旅の前提そのものが変わる場所です。
 
 ## 文化・食事
 
-### 食文化
-- ペッパーポット（国民料理）
-- カレー
-- ロティ
-- シーフード
+ペッパーポットは肉を煮込む郷土料理で、キャッサバ由来の調味料カッサリープが特徴。米と豆を一緒に炊くクックアップ・ライス、ロティとカレーも見つかり、アフリカ系・インド系・先住民族などが関わった食文化の幅が見えます。
 
-インド系住民が多いため、南米でありながらカレー文化が根付いています。
-
-### 宗教・価値観
-多民族国家で、多様性を尊重する文化があります。
-
-### スポーツ・音楽
-- クリケット
-- サッカー
-- レゲエ
-- カリプソ
+海岸部の街並みだけで内陸を想像すると距離感を読み違えます。森や川の近くで泊まるなら、先住民族のコミュニティーがガイドや宿泊を受け入れている場所を選び、立ち入りや撮影の決まりを現地で聞くとよいです。
 
 ## 観光地
-
-首都の木造建築から、川と熱帯雨林の奥にある大滝へ。
 
 ## 世界遺産
 
@@ -138,16 +141,8 @@ sights:
 
 ## 気候・ベストシーズン
 
-**季節の目安：** 2〜4月、8〜11月（比較的乾季）
-
-### 海岸部
-首都ジョージタウン周辺。熱帯気候ですが海風があり比較的過ごしやすいです。
-
-### 内陸部
-熱帯雨林が広がり、高温多湿です。
-
-### 南西部
-サバンナ地帯が広がり、森林とは違った景色になります。
+- **海岸部**：5〜8月ごろと12〜1月ごろに雨が多くなりやすい。その他の月も雨は降るので、街歩きと空港移動にはゆとりを。
+- **内陸部**：雨で滝の水量が増えても、雲や飛行場の状態で飛べないことがある。内陸の川や道路は場所によって条件が異なるため、[ガイアナ観光局](https://guyanatourism.com/faq/)と運航者の案内を確認。
 
 ## 特徴
 
@@ -160,19 +155,29 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+[外務省のガイアナ海外安全情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_294.html)を2026年12月18日に確認。ジョージタウンでは夜間や人の少ない場所の徒歩を避ける。国際線のチェディ・ジェーガン国際空港（GEO）と、国内小型機で使われるオグル側（OGL）は別。国際線の予約票ではGEOとOGLを確認して移動手段を分ける。
 
-### 初回向け
-ジョージタウン → カイエトゥール滝 → 市内観光
+### モデルプラン：ジョージタウンとカイエトゥールの6日間・5泊
 
-### 自然重視
-ジョージタウン → イウォクラマ森林 → カイエトゥール滝 → シェルビーチ
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | ジョージタウン | 空港から送迎で宿へ。日中に大聖堂や市内を巡る。 |
+| 3〜5日目 | ジョージタウン | カイエトゥールをこの中で1日予約し、天気と催行人数に対応する余白を残す。余裕があれば別日に川沿いへ。 |
+| 6日目 | ジョージタウン | 国際線の空港へ。内陸ロッジは追加の泊数を取れる旅に分ける。 |
 
-### 文化重視
-ジョージタウン → 博物館 → 市場 → 植民地建築巡り
+### 旅費の目安：158,000〜285,000 GYD
 
-### 冒険重視
-レセム → サバンナ → ジャングルツアー
+大人1人、個室5泊・食事6日分・空港移動・カイエトゥールの日帰り飛行ツアーを含む概算。国際線、保険、内陸ロッジは別。
+
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（5泊） | 55,000〜100,000 GYD |
+| 食費（6日） | 18,000〜33,000 GYD |
+| 空港・市内移動 | 21,000〜46,000 GYD |
+| 小型機ツアー・入場・予備費 | 64,000〜106,000 GYD |
+| 合計 | 158,000〜285,000 GYD |
+
+[Air Services Limitedのカイエトゥール日帰り案内](https://aslgy.com/tours/kaieteur)には54,000 GYD（270 USD）の掲載例がある。満席や催行人数未達、天候不良もあり得るため、変更条件と集合空港まで確認する。
 
 ## 歴史
 
@@ -240,3 +245,12 @@ Guyana is the only English-speaking country in South America. It is located betw
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：ガイアナ](https://whc.unesco.org/en/statesparties/gy/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- カイエトゥール滝：[写真・Amanda](https://commons.wikimedia.org/wiki/File:Kaieteur_Falls_Aerial_02.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- セント・ジョージ大聖堂：[写真・David Stanley](https://commons.wikimedia.org/wiki/File:St_George%27s_Anglican_Cathedral_%2813624918594%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- イウォクラマ森林保護区：[写真・M M](https://commons.wikimedia.org/wiki/File:Iwokrama_Rainforest%2C_Guyana_%2812178909973%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- エセキボ川とバーティカ：[写真・Dan Sloan](https://commons.wikimedia.org/wiki/File:Essequibo_River_-_Bartica%2C_Guyana_%2823571825811%29.jpg)（[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)）。

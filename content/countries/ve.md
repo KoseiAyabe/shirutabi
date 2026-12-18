@@ -25,59 +25,50 @@ travel:
     - label: "言語"
       text: "スペイン語。憲法上、先住民言語も先住民社会では公用語として認められています。"
     - label: "治安"
-      text: "一部地域は渡航中止勧告（レベル3）、その他も不要不急の渡航を控えるレベル2です（外務省、2026年12月15日確認）。"
+      text: "2026年12月確認時点で全国に外務省の危険情報（レベル2以上）が出ているため、観光向けの日程や旅費例は掲載していません。"
       source: "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_260.html"
 sights:
   - name: "カナイマ国立公園・エンジェルフォール"
-    description: "テプイと呼ばれる台地の断崖から巨大な滝が流れ落ちる世界自然遺産。"
+    description: "ギアナ高地のテーブルマウンテン、アウヤンテプイの断崖から、一筋の滝が森へ落ちる。下まで届く前に水が霧になるほどの落差で、雨の多い時期と乾いた時期で水の勢いも変わる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Angel_Falls_in_Venezuela.jpg/960px-Angel_Falls_in_Venezuela.jpg"
+      alt: "カナイマ国立公園の断崖から白い水が落ちるエンジェルフォール"
+      source: "https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg"
   - name: "ロライマ山"
-    description: "ブラジル・ガイアナとの国境付近にそびえる、平らな山頂が特徴の山。"
+    description: "ベネズエラ・ガイアナ・ブラジルの国境にまたがるテプイ。切り立った岩壁の上には、風雨に削られた岩や、養分の少ない地面に適応した植物が見られる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Monte_Roraima%2C_ponto_mais_alto.jpg/960px-Monte_Roraima%2C_ponto_mais_alto.jpg"
+      alt: "風雨に削られた岩が広がるロライマ山の山頂"
+      source: "https://commons.wikimedia.org/wiki/File:Monte_Roraima%2C_ponto_mais_alto.jpg"
   - name: "ロス・ロケス諸島"
-    description: "白い砂州と浅い青緑の海が連なるカリブ海の島々。"
+    description: "カリブ海に浮かぶサンゴ礁の島々。空から見ると、白い砂州の周りに浅瀬の水色と外海の濃い青が重なり、陸からは見えにくい礁の形がよく分かる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/DJI_0001-3.jpg/960px-DJI_0001-3.jpg"
+      alt: "上空から見たロス・ロケス諸島カヨ・デ・アグアの砂州"
+      source: "https://commons.wikimedia.org/wiki/File:DJI_0001-3.jpg"
+  - name: "モロコイ国立公園"
+    description: "北西のファルコン州にあり、沿岸のマングローブと沖合の小島がひと続きの景観をつくる。遠く離れたロス・ロケスとは違い、本土側の湿地とカリブ海のつながりが分かる場所。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cayo_Sombrero_Parque_Nacional_Morrocoy.jpg/960px-Cayo_Sombrero_Parque_Nacional_Morrocoy.jpg"
+      alt: "モロコイ国立公園の小島カヨ・ソンブレロ"
+      source: "https://commons.wikimedia.org/wiki/File:Cayo_Sombrero_Parque_Nacional_Morrocoy.jpg"
   - name: "メリダとアンデス山脈"
     description: "ベネズエラ西部の高地都市と、背後に連なる山岳地帯。"
-  - name: "モロコイ国立公園"
-    description: "マングローブと小島、浅瀬が入り組んだカリブ海沿岸の公園。"
   - name: "オリノコ・デルタ"
     description: "大河の河口で、水路と湿地が網の目のように広がります。"
 ---
 
 # ベネズエラ｜Venezuela
 
-ギアナ高地の切り立った台地から、エンジェルフォールが流れ落ちます。北にはカリブ海、西にはアンデスが広がる国です。
+カリブ海の砂州から、雲が引っかかるギアナ高地の断崖まで。ベネズエラの地図を北から南へたどると、海沿いに都市が集まる理由と、内陸に手つかずの景観が広がる理由が見えてきます。世界遺産カナイマの滝だけでなく、屋台のアレパからも南米とカリブ海が交わる国の姿を知ることができます。
 
 ## 文化・食事
 
-### 食文化
+朝食や軽食に身近な**アレパ**は、トウモロコシの生地を丸く焼き、割って具を詰めたもの。鶏肉とアボカドを合わせたレイナ・ペピアーダや、チーズを挟んだものなど、具で印象が変わります。黒豆と牛肉のほぐし煮、米、揚げたプランテンを組み合わせたパベジョン・クリオージョは、甘いものと塩気のあるものが一皿に並ぶ料理です。
 
-・**アレパ**  
-トウモロコシ粉を焼いたパンに、肉、チーズ、豆、卵などを挟む代表食です。
-
-・**パベジョン・クリオージョ**  
-細く裂いた牛肉、黒豆、白米、揚げたプランテンを組み合わせた国民的料理です。
-
-・**カチャパ**  
-甘みのあるトウモロコシのパンケーキ。チーズを挟むことが多い料理です。
-
-・**アジャカ**  
-トウモロコシ生地に肉や野菜を包み、バナナの葉で蒸すクリスマス料理です。
-
-・**テケーニョ**  
-チーズを生地で包んで揚げた軽食です。
-
-### 宗教・価値観
-
-カトリックを中心とするキリスト教文化が強い一方、アフリカ系、先住民、カリブ文化の影響もあります。家族や親族のつながりが重視され、会話や音楽、食事を共有する文化が盛んです。
-
-### スポーツ・音楽
-
-最も人気のあるスポーツは**野球**です。多数の選手をMLBへ輩出しています。サッカー、バスケットボール、ボクシングも人気があります。
-
-音楽では、ホローポ、サルサ、メレンゲ、レゲトン、ガイタ・スリアナなどが親しまれています。ホローポでは、小型ハープ、クアトロ、マラカスが使われます。
+クリスマスの**アヤカ**は、肉などの具をトウモロコシ生地で包み、バナナの葉でくるんでゆでます。リャノスの音楽ホローポでは、アルパ（ハープ）、クアトロ（4弦の楽器）、マラカスが重なります。同じ国でも、カリブ海沿岸の食卓と内陸の平原とでは味や音に違いがあります。
 
 ## 観光地
-
-台地の滝からカリブ海の島々まで、対照的な地形が広がります。
 
 ## 世界遺産
 
@@ -155,25 +146,11 @@ sights:
 
 ## 気候・ベストシーズン
 
-### 北部海岸・カラカス周辺
+- **カリブ海沿岸・島しょ部：** 一年を通じて気温が高め。比較的乾いた時期がある一方、沿岸と沖合では風や海の状態が異なります。
+- **内陸のリャノス・ギアナ高地：** 雨の多い時期は川が増水し、平原の景色や滝の水量が変わります。乾く時期には逆に水位が下がります。
+- **西部アンデス：** メリダの市街地と高山では、同じ日でも気温が大きく違います。海岸部の気温は山の目安にはなりません。
 
-熱帯に位置しますが、カラカスは標高約900mの盆地にあるため、海岸都市より比較的涼しく感じられます。乾季と雨季があり、山沿いでは急な雨や霧も発生します。
-
-### カリブ海沿岸・島しょ部
-
-高温で日差しが強く、年間を通じて海水浴が可能です。ロス・ロケス諸島やマルガリータ島では、乾燥した景観と透明度の高い海が特徴です。
-
-### 西部アンデス山脈
-
-メリダ周辺には標高4,000mを超える山々があります。高度によって気温が大きく変わり、高地では朝晩がかなり冷えます。
-
-### 中央平原・リャノス
-
-広大な熱帯サバンナです。雨季には湿地や川が広がり、乾季には草原が乾燥します。カピバラ、アナコンダ、ワニ、多数の野鳥などを観察できます。
-
-### 南東部ギアナ高地
-
-テーブルマウンテン「テプイ」が広がる高温多湿の地域です。熱帯雨林、巨大な滝、断崖があり、天候が変わりやすく、アクセスも困難です。
+季節は風景を理解するための目安です。気候が穏やかになる時期でも、渡航の安全性は別に判断する必要があります。
 
 ## 特徴
 
@@ -189,7 +166,12 @@ sights:
 
 ## 旅行情報
 
-外務省の危険情報を確認してください。不要不急の観光を想定したルートは掲載していません。
+### 渡航情報（2026年12月確認）
+
+外務省は国境周辺の一部などに**レベル3（渡航中止勧告）**、カラカスを含むその他の地域に**レベル2（不要不急の渡航は止めてください）**を出しています。そのため、観光を前提としたモデル日程や旅費例は掲載していません。国全体の見出しだけでなく、地域ごとの最新情報をご確認ください。
+
+- [外務省 海外安全ホームページ：ベネズエラの危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_260.html)
+- [UNESCO：カナイマ国立公園](https://whc.unesco.org/en/list/701/)
 
 ## 歴史
 
@@ -276,3 +258,12 @@ Venezuela is a country on the northern coast of South America. It is famous for 
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：ベネズエラ](https://whc.unesco.org/en/statesparties/ve/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_260.html)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- カナイマ国立公園・エンジェルフォール：[写真・Luis Carillo, Venezuela](https://commons.wikimedia.org/wiki/File:Angel_Falls_in_Venezuela.jpg)（[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）。
+- ロライマ山：[写真・Tinhojv](https://commons.wikimedia.org/wiki/File:Monte_Roraima%2C_ponto_mais_alto.jpg)（[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- ロス・ロケス諸島：[写真・Orgbluewater](https://commons.wikimedia.org/wiki/File:DJI_0001-3.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- モロコイ国立公園：[写真・Hireem](https://commons.wikimedia.org/wiki/File:Cayo_Sombrero_Parque_Nacional_Morrocoy.jpg)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/4.0/)）。

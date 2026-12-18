@@ -30,44 +30,44 @@ travel:
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
   - name: "トレス・デル・パイネ国立公園"
-    description: "パタゴニアの岩峰と氷河、青緑色の湖が並ぶ国立公園。"
+    description: "湖の向こうに角のようなクエルノス・デル・パイネが立つ。長い縦走をしなくても、道路沿いの展望や短い散策でパタゴニアらしい地形を楽しめる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Cuernos_del_Paine_at_Torres_del_Paine.jpg/960px-Cuernos_del_Paine_at_Torres_del_Paine.jpg"
+      alt: "トレス・デル・パイネの湖と稜線"
+      source: "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_at_Torres_del_Paine.jpg"
   - name: "アタカマ砂漠"
-    description: "極度に乾燥した北部の砂漠。塩の大地や谷が連なります。"
+    description: "サン・ペドロ・デ・アタカマから近い月の谷では、夕方になると岩と砂の起伏に影が伸びる。高地の遠出を始める前の一日に。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Valle_de_la_Luna_%2849576911332%29.jpg/960px-Valle_de_la_Luna_%2849576911332%29.jpg"
+      alt: "アタカマ砂漠の月の谷に広がる縞模様の岩山"
+      source: "https://commons.wikimedia.org/wiki/File:Valle_de_la_Luna_%2849576911332%29.jpg"
   - name: "ラパ・ヌイ（イースター島）"
-    description: "太平洋に浮かぶ島。海岸や斜面に立つモアイ像で知られます。"
+    description: "アフ・トンガリキでは広い祭壇にモアイが並ぶ。像だけでなく、祭壇から海や集落への位置関係を現地ガイドの説明と一緒に見ると印象に残る。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Ahu_Tongariki%2C_Rapa_Nui%2C_Easter_Island.jpg/960px-Ahu_Tongariki%2C_Rapa_Nui%2C_Easter_Island.jpg"
+      alt: "ラパ・ヌイのアフ・トンガリキに並ぶモアイ"
+      source: "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki%2C_Rapa_Nui%2C_Easter_Island.jpg"
   - name: "バルパライソ歴史地区"
-    description: "坂の多い太平洋の港町。丘に色とりどりの家が重なっています。"
+    description: "丘に沿って街が重なり、坂を曲がると海の方向が見える港町。昼間に主要な通りを選び、上り下りも街歩きの一部として楽しみたい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Valparaiso_-_Cerro_Jimenez.jpg/960px-Valparaiso_-_Cerro_Jimenez.jpg"
+      alt: "バルパライソのセロ・ヒメネスに密集する色鮮やかな住宅"
+      source: "https://commons.wikimedia.org/wiki/File:Valparaiso_-_Cerro_Jimenez.jpg"
   - name: "エル・タティオ間欠泉"
     description: "アンデス高地の地熱地帯。冷えた朝には蒸気が白く立ち上ります。"
 ---
 
 # チリ｜Chile
 
-北のアタカマ砂漠から南の氷河まで、アンデスと太平洋に挟まれた細長い国。沖合にはラパ・ヌイもあります。
+南北に細長いチリでは、南へ向かうだけで旅の景色がまるごと変わります。北には雨の少ないアタカマ、中央には港町と首都、南には風と氷河に削られたパタゴニア。ラパ・ヌイまで足を延ばすなら、それだけで別の旅。最初の一週間は、一つの地域を軸にするとチリが広いことを移動時間ではなく景色で実感できます。
 
 ## 文化・食事
 
-### 食文化
+海岸線の長さは食卓に表れます。市場では魚介のスープや、貝を使った料理が見つかる一方、南部では牧畜や先住民族の食文化が土地ごとに異なります。肉や具を包んだエンパナーダは、短い移動の合間にも取り入れやすい一品です。
 
-- エンパナーダ
-- パステル・デ・チョクロ
-- 新鮮なシーフード
-- チリワイン
-
-### スポーツ
-
-- サッカー
-- テニス
-
-### 特産品
-
-- ワイン
-- ラピスラズリ
-- サーモン
+中央部の港町バルパライソでは、斜面に合わせた階段や昇降機が街のかたちを作っています。遠くのラパ・ヌイはポリネシアの文化圏にあり、チリ本土の港町や山の風景とは異なる文脈で訪れたい場所です。
 
 ## 観光地
-
-火山と砂漠の北、港の中部、氷河の南。太平洋にはラパ・ヌイがあります。
 
 ## 世界遺産
 
@@ -127,12 +127,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-チリは**南北約4,300km**もあるため、地域によって気候が大きく異なります。
-
-- **北部**：世界で最も乾燥した砂漠の一つ・アタカマ砂漠
-- **中部**：地中海性気候（ワイン産地）
-- **南部**：冷涼で氷河やフィヨルドが広がる
-- **パタゴニア**：強風と雄大な自然
+- **パタゴニア**：11〜3月ごろは日が長く、散策の選択肢が広がる。真夏でも風は強く、風雨の予備日が欲しい。冬のルート閉鎖や装備条件は[CONAF](https://www.conaf.cl/parque_nacionales/parque-nacional-torres-del-paine/)の案内を優先。
+- **アタカマ**：乾燥していても高地は朝夜に冷える。1〜2月ごろはアンデス高地の降雨で道路やツアーに影響することがある。
+- **中央部**：春の9〜11月、秋の3〜5月はサンティアゴと港町の街歩きを組みやすい。ラパ・ヌイは本土と天気も入島条件も別で確認する。
 
 ## 特徴
 
@@ -146,19 +143,29 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+外務省の[チリ危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_251.html)を2026年12月18日に確認。全土レベル1。都市ではスマホを狙う盗難に注意し、デモに近づかない。国立公園では強風下の長い登山を旅程に固定せず、交通機関と短い立ち寄りを中心に考える。
 
-### 初回向け
+### モデルプラン：サンティアゴとパタゴニアの8日間・7泊
 
-サンティアゴ → バルパライソ → アタカマ砂漠
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | サンティアゴ | 到着後に市内。バルパライソは早く出られる日だけの日帰り候補に。 |
+| 3〜6日目 | プエルト・ナタレス | 国内線でナタレス、またはプンタ・アレナスから陸路。パイネの展望地と短い散策を回り、別の日を強風・雨の予備に。 |
+| 7〜8日目 | サンティアゴ | 国際線の前日に首都へ戻り、翌日は空港へ。アタカマやラパ・ヌイは別旅程に。 |
 
-### 絶景重視
+### 旅費の目安：1,020,000〜1,860,000 CLP
 
-サンティアゴ → トレス・デル・パイネ国立公園 → パタゴニア
+大人1人、個室7泊と食事8日、国内線往復とナタレスからの公園日帰り移動を含む概算。国際線、保険、Wトレックの山小屋、ラパ・ヌイは含まない。
 
-### 世界遺産重視
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 350,000〜630,000 CLP |
+| 食費（8日） | 160,000〜300,000 CLP |
+| 国内線・空港・公園への移動 | 420,000〜750,000 CLP |
+| 入場・予備費 | 90,000〜180,000 CLP |
+| 合計 | 1,020,000〜1,860,000 CLP |
 
-サンティアゴ → バルパライソ → イースター島
+[トレス・デル・パイネ公園の2026年料金表](https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/)では外国人の大人1日券32,400 CLP。公園入場とバス・日帰りツアーは別。複数日なら滞在日数に合う券を[公園の案内](https://www.conaf.cl/parque_nacionales/parque-nacional-torres-del-paine/)から確認する。
 
 ## 歴史
 
@@ -231,3 +238,12 @@ Chile is a long and narrow country on the west coast of South America. It is fam
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：チリ](https://whc.unesco.org/en/statesparties/cl/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- トレス・デル・パイネ国立公園：[写真・Calliwhitehead](https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_at_Torres_del_Paine.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- アタカマ砂漠：[写真・David Stanley](https://commons.wikimedia.org/wiki/File:Valle_de_la_Luna_%2849576911332%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- ラパ・ヌイ（イースター島）：[写真・Yasna sunflower](https://commons.wikimedia.org/wiki/File:Ahu_Tongariki%2C_Rapa_Nui%2C_Easter_Island.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- バルパライソ歴史地区：[写真・Farisori](https://commons.wikimedia.org/wiki/File:Valparaiso_-_Cerro_Jimenez.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。

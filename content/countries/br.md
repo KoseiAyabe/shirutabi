@@ -30,47 +30,46 @@ travel:
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
   - name: "コルコバードのキリスト像"
-    description: "山頂の像と展望台から、リオの湾と街を一望できます。"
+    description: "そびえる像の足元から、湾と住宅地の間に山が入り込むリオの地形が見える。山頂に雲がかかる日は展望がないため、滞在の序盤に入れて予備日を残す。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Christ_the_Redeemer_-_Cristo_Redentor_-_Rio.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor_-_Rio.jpg"
+      alt: "リオデジャネイロのコルコバードに立つキリスト像"
+      source: "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor_-_Rio.jpg"
+  - name: "コパカバーナ海岸"
+    description: "弧を描く砂浜と大通りに沿って、波模様の歩道が続く。砂浜の散歩だけで、リオでは街と海がどれほど近いかが分かる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Copacabana_beach_and_neighborhood_-_Rio_de_Janeiro%2C_Brazil_%285269499954%29.jpg/960px-Copacabana_beach_and_neighborhood_-_Rio_de_Janeiro%2C_Brazil_%285269499954%29.jpg"
+      alt: "コパカバーナ海岸沿いの波模様の歩道とホテル街"
+      source: "https://commons.wikimedia.org/wiki/File:Copacabana_beach_and_neighborhood_-_Rio_de_Janeiro%2C_Brazil_%285269499954%29.jpg"
   - name: "イグアスの滝（ブラジル側）"
-    description: "国境をまたぐ滝群。対岸に並ぶ滝を広い視野で見渡せます。"
+    description: "対岸を横に見渡せるため、一本の滝ではなく水のカーテンが連なる全景を楽しめる。展望通路では水しぶきが届くので、薄手の雨具があると動きやすい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/PARNA_do_Igua%C3%A7u_-_Jmsfiuza10%28001%29.jpg/960px-PARNA_do_Igua%C3%A7u_-_Jmsfiuza10%28001%29.jpg"
+      alt: "ブラジル側から望んだイグアスの複数の滝と林"
+      source: "https://commons.wikimedia.org/wiki/File:PARNA_do_Igua%C3%A7u_-_Jmsfiuza10%28001%29.jpg"
+  - name: "レンソイス・マラニャンセス国立公園"
+    description: "雨季に砂丘の谷を水が満たし、白い砂に青や緑の浅い湖が現れる。リオ・イグアスとは離れているので、サンルイスを経由する別の旅でゆっくり巡りたい。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Lagoon_in_high_sanddunes%2C_Len%C3%A7%C3%B3is_Maranhenses.jpg/960px-Lagoon_in_high_sanddunes%2C_Len%C3%A7%C3%B3is_Maranhenses.jpg"
+      alt: "高い白砂の間に水をたたえるレンソイス・マラニャンセスのラグーン"
+      source: "https://commons.wikimedia.org/wiki/File:Lagoon_in_high_sanddunes%2C_Len%C3%A7%C3%B3is_Maranhenses.jpg"
   - name: "アマゾン熱帯雨林"
     description: "巨大な川と森林が広がる北部。マナウスから川の景色へ足を延ばせます。"
-  - name: "コパカバーナ海岸"
-    description: "リオの市街地に沿って伸びる弧状のビーチ。波模様の遊歩道も目印。"
   - name: "ポン・ジ・アスーカル"
     description: "ロープウェーで上る岩山。グアナバラ湾の入口に立っています。"
-  - name: "レンソイス・マラニャンセス国立公園"
-    description: "白い砂丘のくぼみに、雨の季節に水がたまり青い池が現れます。"
 ---
 
 # ブラジル｜Brazil
 
-リオのビーチも、アマゾンの熱帯雨林も、同じブラジル。ポルトガル語圏の南米最大の国で、音楽や料理も地域で大きく違います。
+リオの海岸から山を見上げ、次にコルコバードから同じ街を見下ろすと、ブラジルの都市が風景の中にあることが伝わります。イグアスでは水の轟音、北東のレンソイスでは雨がつくる静かな湖。全部を一度に回るには広すぎる国なので、最初は旅の主役を二つに絞ると、景色が記憶に残ります。
 
 ## 文化・食事
 
-### 食文化
+黒豆と肉を煮込むフェイジョアーダは、白いごはんや炒ったキャッサバ粉のファロッファと食べる料理。沿岸部では魚介を煮込むムケッカにも土地ごとの違いがあり、同じ料理名でもバイーアやエスピリトサントで味や仕立てが変わります。
 
-- シュラスコ
-- フェイジョアーダ
-- アサイー
-- ポン・デ・ケイジョ
-
-### スポーツ
-
-- サッカー
-- バレーボール
-- F1
-
-### 音楽
-
-- サンバ
-- ボサノヴァ
-- フォホー
+サンバやカポエイラにはアフリカ系ブラジル人の歴史が刻まれています。リオのカーニバルはよく知られた入口ですが、街の市場、音楽の催し、料理からも、地域によって表情の違う文化に触れられます。
 
 ## 観光地
-
-リオの海岸、イグアスの滝、アマゾンの森。同じ国でもそれぞれが別の旅になります。
 
 ## 世界遺産
 
@@ -147,21 +146,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-### 北部
-
-アマゾン熱帯雨林が広がる熱帯気候。
-
-### 北東部
-
-一年中暖かく、美しいビーチリゾートが続きます。
-
-### 南東部
-
-サンパウロ・リオデジャネイロは温暖で四季があります。
-
-### 南部
-
-冬には霜が降り、まれに雪が降る地域もあります。
+- **リオ**：南半球の夏（12〜3月ごろ）は暑く、にわか雨や混雑も増えやすい。5〜9月ごろは比較的穏やかで街歩き向き。海水浴と展望を同じ日だけに詰めない。
+- **イグアス**：通年で見学候補になるが、雨や増水で展望通路の一部が閉まることがある。到着翌日を主日、もう1日を予備に。
+- **レンソイス**：雨の後の5〜9月ごろがラグーンを見やすい目安。時期と場所で水位が変わるため、[観光省の公園ガイド](https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/rede-inteligencia-mercado/Boletim_Parques_do_Brasil_BIMT_6a_Edicao_compressed.pdf#page=22)と現地の案内を確認。
 
 ## 特徴
 
@@ -175,23 +162,29 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+外務省の[ブラジル危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_259.html)を2026年12月18日に確認。リオ周辺はレベル1。非公式のファベーラ見学や人気のない場所での夜間の徒歩を避け、移動中はスマホを出しっぱなしにしない。リオのGIGとSDU、サンパウロのGRUとCGHはそれぞれ別空港。国内線は乗り継ぎ都市と空港まで見て買う。
 
-### 初回向け
+### モデルプラン：リオとブラジル側イグアスの8日間・7泊
 
-サンパウロ → リオデジャネイロ → イグアスの滝
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜4日目 | リオ | 到着日は休息。コルコバードとコパカバーナを別の日にし、雲や強い雨で順番を入れ替える。 |
+| 5〜6日目 | フォス・ド・イグアス | 国内線で移動。翌日にブラジル側の滝を訪ね、越境しなくても見応えのある旅にする。 |
+| 7〜8日目 | 国際便の出発都市 | 前日にリオかサンパウロの出発空港側へ。別切り航空券なら特に同日乗り継ぎを避ける。 |
 
-### 自然重視
+### 旅費の目安：3,840〜7,130 BRL
 
-マナウス → アマゾン熱帯雨林 → パンタナール湿原
+大人1人、個室7泊・食事8日間・国内線2区間を計上した概算。日本からの航空券、保険、年末年始やカーニバルの割増、レンソイスは別。
 
-### 文化重視
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 1,540〜2,800 BRL |
+| 食費（8日） | 640〜1,120 BRL |
+| 国内線2区間・空港と市内の移動 | 1,300〜2,450 BRL |
+| 入場・予備費 | 360〜760 BRL |
+| 合計 | 3,840〜7,130 BRL |
 
-ブラジリア → サルヴァドール → オウロ・プレト
-
-### ビーチ重視
-
-リオデジャネイロ → イーリャ・グランジ → 北東部リゾート
+[イグアス国立公園の2026年通常料金](https://cataratasdoiguacu.com.br/blog/valor-ingressos-para-2026/)は134 BRL（任意の基金寄付3 BRLを含む表示）。通常券で滝の遊歩道に入れるが、ボート体験や空港移動は別料金。
 
 ## 歴史
 
@@ -266,3 +259,12 @@ Brazil is the largest country in South America and the fifth-largest country in 
 - 総面積：[UN Demographic Yearbook 2025, Table 3](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table03.pdf)。
 - 世界遺産：[UNESCO 世界遺産センター：ブラジル](https://whc.unesco.org/en/statesparties/br/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- コルコバードのキリスト像：[写真・Arne Müseler / arne-mueseler.com](https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor_-_Rio.jpg)（[CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de)）。
+- コパカバーナ海岸：[写真・David Berkowitz](https://commons.wikimedia.org/wiki/File:Copacabana_beach_and_neighborhood_-_Rio_de_Janeiro%2C_Brazil_%285269499954%29.jpg)（[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)）。
+- イグアスの滝（ブラジル側）：[写真・Jmsfiuza10](https://commons.wikimedia.org/wiki/File:PARNA_do_Igua%C3%A7u_-_Jmsfiuza10%28001%29.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
+- レンソイス・マラニャンセス国立公園：[写真・Gerda Arendt](https://commons.wikimedia.org/wiki/File:Lagoon_in_high_sanddunes%2C_Len%C3%A7%C3%B3is_Maranhenses.jpg)（[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。

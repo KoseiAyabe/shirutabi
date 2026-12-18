@@ -29,31 +29,44 @@ travel:
     - label: "アクセス"
       text: "日本からは乗り継ぎを含む長距離移動が必要です。運航状況は航空会社で確認してください。"
 sights:
-  - name: "イタイプー・ダム"
-    description: "パラナ川の国境に建つ、ブラジルと共同運用する大規模な水力発電施設。"
-  - name: "トリニダ・デ・パラナとヘスス・デ・タバランゲ"
-    description: "パラグアイ南部に残るイエズス会伝道所遺跡。赤みを帯びた石造建築が特徴です。"
-  - name: "グラン・チャコ"
-    description: "パラグアイ西部に広がる平原。乾燥林や草地に多様な野生動物が暮らします。"
   - name: "アスンシオン旧市街"
-    description: "パラグアイ川沿いの首都。広場や歴史建築を歩いて巡れる地区です。"
+    description: "パラグアイ川に近いロペス宮殿の周辺に、広場や官庁街が集まる。歩く日は日差しの強い時間を避け、日中に川沿いの開けた区間を楽しむ。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Palacio_de_los_L%C3%B3pez_Asunci%C3%B3n_2.jpg/960px-Palacio_de_los_L%C3%B3pez_Asunci%C3%B3n_2.jpg"
+      alt: "アスンシオンのロペス宮殿"
+      source: "https://commons.wikimedia.org/wiki/File:Palacio_de_los_L%C3%B3pez_Asunci%C3%B3n_2.jpg"
+  - name: "トリニダ・デ・パラナとヘスス・デ・タバランゲ"
+    description: "宣教集落だったトリニダでは、赤い石の壁が残っている。ヘススも合わせて見比べると、教会だけでなく集落全体のつくりが分かる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1_-_Church_ruins.jpg/960px-La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1_-_Church_ruins.jpg"
+      alt: "トリニダのイエズス会宣教集落に残る赤い石造教会の遺構"
+      source: "https://commons.wikimedia.org/wiki/File:La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1_-_Church_ruins.jpg"
+  - name: "イタイプー・ダム"
+    description: "パラナ川にまたがるダムはパラグアイとブラジルの共同事業。川の幅や広い貯水池を見ると、その大きさを数字以上に感じる。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Itaipu_Dam%2C_aerial_photograph.jpg/960px-Itaipu_Dam%2C_aerial_photograph.jpg"
+      alt: "イタイプー・ダムとパラナ川の空撮"
+      source: "https://commons.wikimedia.org/wiki/File:Itaipu_Dam%2C_aerial_photograph.jpg"
+  - name: "グラン・チャコ"
+    description: "西側のチャコに入ると、集落の間に平坦な低木地帯が広がる。フィラデルフィア周辺でも町を出ると距離が長い。初回は東部と別行程に。"
+    photo:
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/CHA_-_Rural_road_in_the_Paraguayan_Chaco_near_Filadelfia%2C_2023.jpg/960px-CHA_-_Rural_road_in_the_Paraguayan_Chaco_near_Filadelfia%2C_2023.jpg"
+      alt: "パラグアイのフィラデルフィア近郊のチャコを通る未舗装路"
+      source: "https://commons.wikimedia.org/wiki/File:CHA_-_Rural_road_in_the_Paraguayan_Chaco_near_Filadelfia%2C_2023.jpg"
+
 ---
 
 # パラグアイ｜Paraguay
 
-南米の内陸にあり、スペイン語と並んでグアラニー語が日常生活に根付く国です。パラグアイ川を境に、人口の多い東部と広大なチャコが広がります。
+パラグアイの地図では海が遠いのに、首都では川が大きく空を開き、東では別の大河が巨大な発電所を支えています。南の宣教集落の赤い石、西のチャコの乾いた道まで見ると、内陸にも土地ごとに異なる風景があることが分かります。初回は首都と南・東部をつなぎ、西のチャコは余裕のある旅に取っておくのが現実的です。
 
 ## 文化・食事
 
-代表的なのは**マテ茶文化**。特に冷たい水で飲む「テレレ」が非常に人気で、暑いパラグアイでは日常生活の一部です。
+暑い日のテレレはマテを冷たい水で飲む習慣です。水筒と器を持ち歩き、休憩や会話に合わせて飲む姿は街でも見られます。名前がスープのようなソパ・パラグアージャは、実際にはトウモロコシ粉などを使う塩味の焼き物です。
 
-料理では、トウモロコシ粉、チーズ、卵などを使った**ソパ・パラグアージャ**が有名。「sopa＝スープ」なのに、実際には固いコーンブレッドのような料理なのが面白いところです。
-
-ほかにもキャッサバ、牛肉、トウモロコシなどがよく食べられます。
+スペイン語とグアラニー語は、案内の標識だけでなく暮らしの中でも重なります。宣教集落では欧州から来た宣教師だけでなく、建設と維持に関わったグアラニーの人びとにも目を向けると、遺構が単なる廃墟に見えなくなります。
 
 ## 観光地
-
-川沿いの歴史都市、国境のダム、乾燥林が広がる内陸に異なる表情があります。
 
 ## 世界遺産
 
@@ -102,12 +115,9 @@ sights:
 
 ## 気候・ベストシーズン
 
-亜熱帯〜温帯で、夏はかなり暑く、特に北西部チャコ地方では40℃を超えることもあります。南半球なので日本とは季節が逆です。
-
-旅行しやすいのは**4〜6月、8〜10月ごろ**。真夏の12〜2月は暑さがかなり厳しくなります。
-
-
-超有名観光国ではありませんが、その分「南米の普通の暮らし」やグアラニー文化に触れたい人には面白い国です。
+- **5〜9月ごろ**：首都と南部の屋外観光を組みやすい涼しい時期。朝晩は冷える日もあり、薄手の上着が役立つ。
+- **11〜3月ごろ**：暑さと雷雨に備え、屋外の遺跡は朝か夕方へ。午後に長い歩きと移動を重ねない。
+- **チャコ**：同じ季節でも東部と道路事情が違う。未舗装路では雨の影響が大きいため、ガイドと移動車を別途手配する。
 
 ## グアラニー語
 
@@ -125,11 +135,30 @@ sights:
 
 ## 旅行情報
 
-運航・入国条件・地域別の安全情報は変動します。下記は見どころの組み合わせ例です。
+[外務省の危険情報](https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_258.html)を2026年12月18日に確認。アスンシオン周辺とエンカルナシオン、シウダ・デル・エステはレベル1。国境を越えずに巡れるよう組み、長距離バスは日中の便と乗降場所を確認する。ダムの見学施設は両国に別々にあるため、[パラグアイ側の案内](https://www.itaipu.gov.py/turismo/como-visitar-itaipu)を見て予約条件を確かめる。
 
-初めてなら、**アスンシオン（2日）→ エンカルナシオン＋イエズス会伝道所（2日）→ シウダー・デル・エステ＋イタイプー・ダム（1〜2日）**という流れが分かりやすいです。
+### モデルプラン：首都・宣教集落・ダムの8日間・7泊
 
-ここまで来れば、国境を越えてブラジル・アルゼンチン側の**イグアスの滝**と組み合わせるのも非常に効率的です。
+| 日程 | 拠点 | 過ごし方 |
+|---|---|---|
+| 1〜2日目 | アスンシオン | 首都の旧市街とパラグアイ川沿いを日中に歩く。 |
+| 3〜4日目 | エンカルナシオン | 長距離バスで移動。翌日にトリニダとヘススへ。二つの遺跡間と帰りの車を先に押さえる。 |
+| 5〜6日目 | 東部 | シウダ・デル・エステ周辺を拠点に、エルナンダリアス側からイタイプーを見学。 |
+| 7〜8日目 | アスンシオン | 国際線の前日に首都へ。チャコは別の旅行に分ける。 |
+
+### 旅費の目安：3,630,000〜6,480,000 PYG
+
+大人1人、個室7泊と8日分の食事、長距離バスと遺跡への車を含む概算。国際線、保険、チャコの四輪駆動車やガイドは別。
+
+| 内訳 | 目安 |
+|---|---:|
+| 宿泊（7泊） | 1,750,000〜3,150,000 PYG |
+| 食費（8日） | 880,000〜1,440,000 PYG |
+| 長距離バス・空港・遺跡への移動 | 780,000〜1,470,000 PYG |
+| 入場・予備費 | 220,000〜420,000 PYG |
+| 合計 | 3,630,000〜6,480,000 PYG |
+
+[観光庁の宣教集落入場案内](https://senatur.gov.py/noticias/senatur-da-a-conocer-actualizacion-de-tasas-de-ingreso-a-las-misiones-jesuiticas/)では外国人料金40,000 PYGで対象3遺跡に使える72時間券。交通は含まない。
 
 ## 歴史
 
@@ -200,3 +229,12 @@ Paraguay is a landlocked country in the heart of South America, bordered by Braz
 - 世界遺産：[UNESCO 世界遺産センター：パラグアイ](https://whc.unesco.org/en/statesparties/py/)。
 - 渡航情報：[日本外務省 海外安全ホームページ](https://www.anzen.mofa.go.jp/)。
 - 時差：[パラグアイ議会・標準時法（法律第7354/2024号）](https://www.bacn.gov.py/leyes-paraguayas/13374/ley-n-7354-2024-que-establece-el-horario-oficial-en-la-rep-blica-del-paraguay)。
+
+### 写真クレジット
+
+画面の写真枠に合わせて一部をトリミングして表示します。
+
+- アスンシオン旧市街：[写真・MosheA](https://commons.wikimedia.org/wiki/File:Palacio_de_los_L%C3%B3pez_Asunci%C3%B3n_2.jpg)（[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)）。
+- トリニダ・デ・パラナとヘスス・デ・タバランゲ：[写真・P. Hughes](https://commons.wikimedia.org/wiki/File:La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1_-_Church_ruins.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+- イタイプー・ダム：[写真・acediscovery](https://commons.wikimedia.org/wiki/File:Itaipu_Dam%2C_aerial_photograph.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+- グラン・チャコ：[写真・Josep M. Gracia](https://commons.wikimedia.org/wiki/File:CHA_-_Rural_road_in_the_Paraguayan_Chaco_near_Filadelfia%2C_2023.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。
